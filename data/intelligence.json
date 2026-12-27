@@ -25642,9 +25642,23 @@
       "source": "NVD",
       "version": "3.1"
     },
+    "CVE-2010-3962": {
+      "fetched_at": "2026-12-27T02:37:55Z",
+      "score": 8.1,
+      "severity": "High",
+      "source": "NVD",
+      "version": "3.1"
+    },
     "CVE-2012-1854": {
       "fetched_at": "2026-12-13T23:04:29Z",
       "score": 7.8,
+      "severity": "High",
+      "source": "NVD",
+      "version": "3.1"
+    },
+    "CVE-2013-3918": {
+      "fetched_at": "2026-12-27T02:38:07Z",
+      "score": 8.8,
       "severity": "High",
       "source": "NVD",
       "version": "3.1"
@@ -25754,6 +25768,13 @@
       "source": "NVD",
       "version": "3.1"
     },
+    "CVE-2021-22555": {
+      "fetched_at": "2026-12-27T02:37:49Z",
+      "score": 7.8,
+      "severity": "High",
+      "source": "NVD",
+      "version": "3.1"
+    },
     "CVE-2021-22681": {
       "fetched_at": "2026-12-18T04:54:48Z",
       "score": 9.8,
@@ -25806,6 +25827,13 @@
     "CVE-2021-39935": {
       "fetched_at": "2026-12-19T20:09:49Z",
       "score": 7.5,
+      "severity": "High",
+      "source": "NVD",
+      "version": "3.1"
+    },
+    "CVE-2021-43226": {
+      "fetched_at": "2026-12-27T02:38:01Z",
+      "score": 7.8,
       "severity": "High",
       "source": "NVD",
       "version": "3.1"
@@ -26185,6 +26213,13 @@
       "fetched_at": "2026-12-12T17:55:58Z",
       "score": 7.2,
       "severity": "High",
+      "source": "NVD",
+      "version": "3.1"
+    },
+    "CVE-2025-27915": {
+      "fetched_at": "2026-12-27T02:37:43Z",
+      "score": 5.4,
+      "severity": "Medium",
       "source": "NVD",
       "version": "3.1"
     },
@@ -28618,7 +28653,7 @@
       "version": "3.1"
     }
   },
-  "generated_at": "2026-12-26T23:08:33Z",
+  "generated_at": "2026-12-27T02:38:10Z",
   "kev": [
     {
       "cve": "CVE-2026-156442",
@@ -36398,10 +36433,10 @@
     },
     {
       "cve": "CVE-2025-27915",
-      "cvss_score": null,
-      "cvss_severity": "Unavailable",
-      "cvss_source": null,
-      "cvss_version": null,
+      "cvss_score": 5.4,
+      "cvss_severity": "Medium",
+      "cvss_source": "NVD",
+      "cvss_version": "3.1",
       "date_added": "2025-10-07T00:00:00Z",
       "description": "Synacor Zimbra Collaboration Suite (ZCS) contains a cross-site scripting vulnerability that exists in the Classic Web Client due to insufficient sanitization of HTML content in ICS files. When a user views an e-mail message containing a malicious ICS entry, its embedded JavaScript executes via an ontoggle event inside a tag. This allows an attacker to run arbitrary JavaScript within the victim's session, potentially leading to unauthorized actions such as setting e-mail filters to redirect messages to an attacker-controlled address. As a result, an attacker can perform unauthorized actions on the victim's account, including e-mail redirection and data exfiltration.",
       "due_date": "2025-10-28T00:00:00Z",
@@ -36416,10 +36451,10 @@
     },
     {
       "cve": "CVE-2021-22555",
-      "cvss_score": null,
-      "cvss_severity": "Unavailable",
-      "cvss_source": null,
-      "cvss_version": null,
+      "cvss_score": 7.8,
+      "cvss_severity": "High",
+      "cvss_source": "NVD",
+      "cvss_version": "3.1",
       "date_added": "2025-10-06T00:00:00Z",
       "description": "Linux Kernel contains a heap out-of-bounds write vulnerability that could allow an attacker to gain privileges or cause a DoS (via heap memory corruption) through user name space.",
       "due_date": "2025-10-27T00:00:00Z",
@@ -36434,10 +36469,10 @@
     },
     {
       "cve": "CVE-2010-3962",
-      "cvss_score": null,
-      "cvss_severity": "Unavailable",
-      "cvss_source": null,
-      "cvss_version": null,
+      "cvss_score": 8.1,
+      "cvss_severity": "High",
+      "cvss_source": "NVD",
+      "cvss_version": "3.1",
       "date_added": "2025-10-06T00:00:00Z",
       "description": "Microsoft Internet Explorer contains an uninitialized memory corruption vulnerability that could allow for remote code execution. The impacted product could be end-of-life (EoL) and/or end-of-service (EoS). Users should discontinue product utilization.",
       "due_date": "2025-10-27T00:00:00Z",
@@ -36452,10 +36487,10 @@
     },
     {
       "cve": "CVE-2021-43226",
-      "cvss_score": null,
-      "cvss_severity": "Unavailable",
-      "cvss_source": null,
-      "cvss_version": null,
+      "cvss_score": 7.8,
+      "cvss_severity": "High",
+      "cvss_source": "NVD",
+      "cvss_version": "3.1",
       "date_added": "2025-10-06T00:00:00Z",
       "description": "Microsoft Windows Common Log File System Driver contains a privilege escalation vulnerability that could allow a local, privileged attacker to bypass certain security mechanisms.",
       "due_date": "2025-10-27T00:00:00Z",
@@ -36470,10 +36505,10 @@
     },
     {
       "cve": "CVE-2013-3918",
-      "cvss_score": null,
-      "cvss_severity": "Unavailable",
-      "cvss_source": null,
-      "cvss_version": null,
+      "cvss_score": 8.8,
+      "cvss_severity": "High",
+      "cvss_source": "NVD",
+      "cvss_version": "3.1",
       "date_added": "2025-10-06T00:00:00Z",
       "description": "Microsoft Windows contains an out-of-bounds write vulnerability in the InformationCardSigninHelper Class ActiveX control, icardie.dll. An attacker could exploit the vulnerability by constructing a specially crafted webpage. When a user views the webpage, the vulnerability could allow remote code execution. An attacker who successfully exploited this vulnerability could gain the same user rights as the current user. The impacted product could be end-of-life (EoL) and/or end-of-service (EoS). Users should discontinue product utilization.",
       "due_date": "2025-10-27T00:00:00Z",
@@ -62342,41 +62377,1152 @@
   "sources": {
     "cisa_advisories": {
       "error": null,
-      "last_attempt": "2026-12-26T23:08:07Z",
-      "last_success": "2026-12-26T23:08:07Z",
+      "last_attempt": "2026-12-27T02:37:42Z",
+      "last_success": "2026-12-27T02:37:42Z",
       "status": "healthy",
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml"
     },
     "cisa_kev": {
       "error": null,
-      "last_attempt": "2026-12-26T23:08:07Z",
-      "last_success": "2026-12-26T23:08:07Z",
+      "last_attempt": "2026-12-27T02:37:42Z",
+      "last_success": "2026-12-27T02:37:42Z",
       "status": "healthy",
       "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
     },
     "cisa_news": {
       "error": null,
-      "last_attempt": "2026-12-26T23:08:06Z",
-      "last_success": "2026-12-26T23:08:06Z",
+      "last_attempt": "2026-12-27T02:37:42Z",
+      "last_success": "2026-12-27T02:37:42Z",
       "status": "healthy",
       "url": "https://www.cisa.gov/news.xml"
     },
     "threatfox": {
       "error": null,
-      "last_attempt": "2026-12-26T23:08:32Z",
-      "last_success": "2026-12-26T23:08:32Z",
+      "last_attempt": "2026-12-27T02:38:08Z",
+      "last_success": "2026-12-27T02:38:08Z",
       "status": "healthy",
       "url": "https://threatfox-api.abuse.ch/api/v1/"
     },
     "urlhaus": {
       "error": null,
-      "last_attempt": "2026-12-26T23:08:31Z",
-      "last_success": "2026-12-26T23:08:31Z",
+      "last_attempt": "2026-12-27T02:38:07Z",
+      "last_success": "2026-12-27T02:38:07Z",
       "status": "healthy",
       "url": "https://urlhaus-api.abuse.ch/v1/urls/recent/limit/100/"
     }
   },
   "threatfox": [
+    {
+      "confidence": 90,
+      "first_seen": "2026-12-27T02:31:19Z",
+      "id": "2125220",
+      "ioc": "payrtochallan.online",
+      "ioc_type": "domain",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": "https://tajapps.com/research/"
+    },
+    {
+      "confidence": 90,
+      "first_seen": "2026-12-27T02:31:17Z",
+      "id": "2125219",
+      "ioc": "https://files.catbox.moe/0mfnkc.apk",
+      "ioc_type": "url",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": "https://tajapps.com/research/"
+    },
+    {
+      "confidence": 90,
+      "first_seen": "2026-12-27T02:31:15Z",
+      "id": "2125218",
+      "ioc": "https://payrtochallan.online/",
+      "ioc_type": "url",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": "https://tajapps.com/research/"
+    },
+    {
+      "confidence": 50,
+      "first_seen": "2026-12-27T02:15:18Z",
+      "id": "2125217",
+      "ioc": "http://78.25.123.5:33695/i",
+      "ioc_type": "url",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": null
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T01:55:27Z",
+      "id": "2125216",
+      "ioc": "45.86.62.180:443",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://tajapps.com/research/redwing.html"
+    },
+    {
+      "confidence": 55,
+      "first_seen": "2026-12-27T01:55:25Z",
+      "id": "2125215",
+      "ioc": "18tiktokk.shop",
+      "ioc_type": "domain",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://tajapps.com/research/redwing.html"
+    },
+    {
+      "confidence": 50,
+      "first_seen": "2026-12-27T01:55:21Z",
+      "id": "2125214",
+      "ioc": "190.102.43.139:80",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://tajapps.com/research/"
+    },
+    {
+      "confidence": 80,
+      "first_seen": "2026-12-27T01:52:36Z",
+      "id": "2125213",
+      "ioc": "138.124.79.108:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://c2.fe80.network/finding/01a2b532-ff60-7f84-930f-d81590ca3543"
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T01:34:36Z",
+      "id": "2125212",
+      "ioc": "5d49f1c19bdb0e6b67f47b7968e23685b3f2d273bb45ba5ec6251ce6fc3b3ff3",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "source": "threatfox",
+      "threat_type": "payload",
+      "url": "https://bazaar.abuse.ch/sample/5d49f1c19bdb0e6b67f47b7968e23685b3f2d273bb45ba5ec6251ce6fc3b3ff3/"
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T01:33:12Z",
+      "id": "2125211",
+      "ioc": "a684e6f16f5748dd61f3bdaa9ad4192a09db42c7a3ce93ba4f9381fb818577e6",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "source": "threatfox",
+      "threat_type": "payload",
+      "url": "https://bazaar.abuse.ch/sample/a684e6f16f5748dd61f3bdaa9ad4192a09db42c7a3ce93ba4f9381fb818577e6/"
+    },
+    {
+      "confidence": 90,
+      "first_seen": "2026-12-27T01:31:00Z",
+      "id": "2125210",
+      "ioc": "https://cds-q.accarda.com/",
+      "ioc_type": "url",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": "https://clickfix.carsonww.com/domains/cds-q.accarda.com"
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T01:25:42Z",
+      "id": "2125209",
+      "ioc": "7a787f9562a3c437b0970cfc70f6f23266e45cfc58008bb44216536b6cfa21f4",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "source": "threatfox",
+      "threat_type": "payload",
+      "url": "https://bazaar.abuse.ch/sample/7a787f9562a3c437b0970cfc70f6f23266e45cfc58008bb44216536b6cfa21f4/"
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T01:24:03Z",
+      "id": "2125208",
+      "ioc": "fda28787e12c0722b7eaf20ff56293e9825a06ab16c11260ba9bf52d74a0c35e",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "source": "threatfox",
+      "threat_type": "payload",
+      "url": "https://bazaar.abuse.ch/sample/fda28787e12c0722b7eaf20ff56293e9825a06ab16c11260ba9bf52d74a0c35e/"
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T01:22:07Z",
+      "id": "2125207",
+      "ioc": "7c38995ce37a3c42f74dc835b3845a34939a04e2fcf37a80658e57556660acb3",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "source": "threatfox",
+      "threat_type": "payload",
+      "url": "https://bazaar.abuse.ch/sample/7c38995ce37a3c42f74dc835b3845a34939a04e2fcf37a80658e57556660acb3/"
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T01:20:17Z",
+      "id": "2125206",
+      "ioc": "f18780b65723c458ea03cc3b816ae811385d4c1f88023e8fd726ac951388a299",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "source": "threatfox",
+      "threat_type": "payload",
+      "url": "https://bazaar.abuse.ch/sample/f18780b65723c458ea03cc3b816ae811385d4c1f88023e8fd726ac951388a299/"
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T01:18:14Z",
+      "id": "2125205",
+      "ioc": "7d972ae3396705082f530da9bca0157e39c7fc50bcb6605be89ab20f509c7c95",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "source": "threatfox",
+      "threat_type": "payload",
+      "url": "https://bazaar.abuse.ch/sample/7d972ae3396705082f530da9bca0157e39c7fc50bcb6605be89ab20f509c7c95/"
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T01:16:41Z",
+      "id": "2125204",
+      "ioc": "b2d75f9f38c3d254a53f2aa6facbc81b31a357160a3e331d1280e44ef545caa6",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "source": "threatfox",
+      "threat_type": "payload",
+      "url": "https://bazaar.abuse.ch/sample/b2d75f9f38c3d254a53f2aa6facbc81b31a357160a3e331d1280e44ef545caa6/"
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T01:15:15Z",
+      "id": "2125203",
+      "ioc": "6240cdcb1c38322c71f56de1f4a5085e9b71192e9442ba1a352fc47302fb03a8",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "source": "threatfox",
+      "threat_type": "payload",
+      "url": "https://bazaar.abuse.ch/sample/6240cdcb1c38322c71f56de1f4a5085e9b71192e9442ba1a352fc47302fb03a8/"
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T01:13:30Z",
+      "id": "2125202",
+      "ioc": "56b3c5c0cb278700babe92a17c9b10b3c8340f4529f8471a502933279389280c",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "source": "threatfox",
+      "threat_type": "payload",
+      "url": "https://bazaar.abuse.ch/sample/56b3c5c0cb278700babe92a17c9b10b3c8340f4529f8471a502933279389280c/"
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T01:12:13Z",
+      "id": "2125201",
+      "ioc": "b73f43f076a9031b376a77c4b00e570ed228338a983887e1e682407228c71701",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "source": "threatfox",
+      "threat_type": "payload",
+      "url": "https://bazaar.abuse.ch/sample/b73f43f076a9031b376a77c4b00e570ed228338a983887e1e682407228c71701/"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T01:12:01Z",
+      "id": "2125200",
+      "ioc": "23.80.83.194:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": null
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T01:10:38Z",
+      "id": "2125199",
+      "ioc": "5b692a03bbe66c371d42c4d9435f8adba213cde6ae02ccda80df46be178b2abe",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "source": "threatfox",
+      "threat_type": "payload",
+      "url": "https://bazaar.abuse.ch/sample/5b692a03bbe66c371d42c4d9435f8adba213cde6ae02ccda80df46be178b2abe/"
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T01:09:08Z",
+      "id": "2125198",
+      "ioc": "0682094ffadd27b0e27f4a50851d5ff7de30d0c8c5a33e3a67bf39378877a556",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "source": "threatfox",
+      "threat_type": "payload",
+      "url": "https://bazaar.abuse.ch/sample/0682094ffadd27b0e27f4a50851d5ff7de30d0c8c5a33e3a67bf39378877a556/"
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T01:07:25Z",
+      "id": "2125197",
+      "ioc": "e9cda5ed33b7384bd42fe7281822210b6ddadec3a1db866542e7a22ac5f3f319",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "source": "threatfox",
+      "threat_type": "payload",
+      "url": "https://bazaar.abuse.ch/sample/e9cda5ed33b7384bd42fe7281822210b6ddadec3a1db866542e7a22ac5f3f319/"
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T01:05:58Z",
+      "id": "2125196",
+      "ioc": "43558ff4f10d3ae15df2d6efc97936dceef12c8106599ac61c25f240e95742ed",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "source": "threatfox",
+      "threat_type": "payload",
+      "url": "https://bazaar.abuse.ch/sample/43558ff4f10d3ae15df2d6efc97936dceef12c8106599ac61c25f240e95742ed/"
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T01:05:06Z",
+      "id": "2125195",
+      "ioc": "45.136.14.125:7111",
+      "ioc_type": "ip:port",
+      "malware": "VShell",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": null
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T01:04:32Z",
+      "id": "2125194",
+      "ioc": "9c5735ecde1c13b2bdaabc78af099c56e7f1a33f9e354563b2f75067acd1b4f2",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "source": "threatfox",
+      "threat_type": "payload",
+      "url": "https://bazaar.abuse.ch/sample/9c5735ecde1c13b2bdaabc78af099c56e7f1a33f9e354563b2f75067acd1b4f2/"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T01:04:18Z",
+      "id": "2125193",
+      "ioc": "http://180.177.57.231:56795/Mozi.m",
+      "ioc_type": "url",
+      "malware": "Mozi",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": null
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T01:03:00Z",
+      "id": "2125192",
+      "ioc": "b67ff0c1137900cbb86071b37dfd6a53d4f0e4d7cf64ce612bf0ac262a4fdcbe",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "source": "threatfox",
+      "threat_type": "payload",
+      "url": "https://bazaar.abuse.ch/sample/b67ff0c1137900cbb86071b37dfd6a53d4f0e4d7cf64ce612bf0ac262a4fdcbe/"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T01:01:13Z",
+      "id": "2125191",
+      "ioc": "169.128.70.60:11880",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.virustotal.com/gui/file/d5af5f53d1cb721bda1fbfe72a8961f4430e83b9cbe83ea1dc8f997325d730b9"
+    },
+    {
+      "confidence": 50,
+      "first_seen": "2026-12-27T01:00:25Z",
+      "id": "2125190",
+      "ioc": "http://153.117.37.175:37875/i",
+      "ioc_type": "url",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": null
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T00:55:17Z",
+      "id": "2125189",
+      "ioc": "47.251.69.129:8743",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://tajapps.com/research/"
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T00:55:12Z",
+      "id": "2125188",
+      "ioc": "47.251.69.129:8742",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://tajapps.com/research/"
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T00:55:08Z",
+      "id": "2125187",
+      "ioc": "47.251.69.129:8745",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://tajapps.com/research/"
+    },
+    {
+      "confidence": 50,
+      "first_seen": "2026-12-27T00:45:20Z",
+      "id": "2125186",
+      "ioc": "http://72.255.17.119:56617/i",
+      "ioc_type": "url",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": null
+    },
+    {
+      "confidence": 95,
+      "first_seen": "2026-12-27T00:40:29Z",
+      "id": "2125185",
+      "ioc": "https://movistar-app.pages.dev/MiMovistar5G.apk",
+      "ioc_type": "url",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": "https://tajapps.com/research/"
+    },
+    {
+      "confidence": 95,
+      "first_seen": "2026-12-27T00:40:25Z",
+      "id": "2125184",
+      "ioc": "https://movistar-app.pages.dev/",
+      "ioc_type": "url",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": "https://tajapps.com/research/"
+    },
+    {
+      "confidence": 50,
+      "first_seen": "2026-12-27T00:28:47Z",
+      "id": "2125183",
+      "ioc": "103.1.225.123:443",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/103.1.225.123"
+    },
+    {
+      "confidence": 50,
+      "first_seen": "2026-12-27T00:28:47Z",
+      "id": "2125182",
+      "ioc": "103.1.225.124:80",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/103.1.225.124"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:28:35Z",
+      "id": "2125181",
+      "ioc": "103.140.154.190:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/103.140.154.190"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:28:09Z",
+      "id": "2125180",
+      "ioc": "102.220.162.190:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": null
+    },
+    {
+      "confidence": 50,
+      "first_seen": "2026-12-27T00:27:39Z",
+      "id": "2125179",
+      "ioc": "114.55.227.168:3101",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/114.55.227.168"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:27:30Z",
+      "id": "2125178",
+      "ioc": "118.107.18.126:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/118.107.18.126"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:27:27Z",
+      "id": "2125177",
+      "ioc": "107.149.158.215:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": null
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:27:23Z",
+      "id": "2125176",
+      "ioc": "121.127.253.248:9000",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/121.127.253.248"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:27:05Z",
+      "id": "2125175",
+      "ioc": "107.149.188.65:9000",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": null
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:26:41Z",
+      "id": "2125174",
+      "ioc": "143.92.37.195:443",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/143.92.37.195"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:26:12Z",
+      "id": "2125173",
+      "ioc": "154.219.100.223:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": null
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:26:09Z",
+      "id": "2125172",
+      "ioc": "152.114.193.144:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/152.114.193.144"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:26:07Z",
+      "id": "2125171",
+      "ioc": "61.37.18.167:443",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": null
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:25:59Z",
+      "id": "2125170",
+      "ioc": "154.222.24.27:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/154.222.24.27"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:25:50Z",
+      "id": "2125169",
+      "ioc": "156.238.238.177:443",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/156.238.238.177"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:25:46Z",
+      "id": "2125168",
+      "ioc": "156.240.53.124:80",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/156.240.53.124"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:25:36Z",
+      "id": "2125167",
+      "ioc": "162.211.181.95:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/162.211.181.95"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:25:29Z",
+      "id": "2125166",
+      "ioc": "167.172.43.167:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/167.172.43.167"
+    },
+    {
+      "confidence": 50,
+      "first_seen": "2026-12-27T00:25:28Z",
+      "id": "2125165",
+      "ioc": "168.110.126.229:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/168.110.126.229"
+    },
+    {
+      "confidence": 50,
+      "first_seen": "2026-12-27T00:25:15Z",
+      "id": "2125164",
+      "ioc": "175.24.163.95:443",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/175.24.163.95"
+    },
+    {
+      "confidence": 50,
+      "first_seen": "2026-12-27T00:25:10Z",
+      "id": "2125163",
+      "ioc": "179.236.110.76:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/179.236.110.76"
+    },
+    {
+      "confidence": 50,
+      "first_seen": "2026-12-27T00:25:07Z",
+      "id": "2125162",
+      "ioc": "181.215.45.149:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/181.215.45.149"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:24:55Z",
+      "id": "2125161",
+      "ioc": "185.223.207.51:9443",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/185.223.207.51"
+    },
+    {
+      "confidence": 50,
+      "first_seen": "2026-12-27T00:24:45Z",
+      "id": "2125160",
+      "ioc": "192.210.164.169:80",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/192.210.164.169"
+    },
+    {
+      "confidence": 50,
+      "first_seen": "2026-12-27T00:24:23Z",
+      "id": "2125159",
+      "ioc": "202.61.139.25:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/202.61.139.25"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:23:33Z",
+      "id": "2125158",
+      "ioc": "23.139.212.56:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/23.139.212.56"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:23:28Z",
+      "id": "2125157",
+      "ioc": "24.199.103.43:443",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/24.199.103.43"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:23:05Z",
+      "id": "2125156",
+      "ioc": "31.57.243.158:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/31.57.243.158"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:23:02Z",
+      "id": "2125155",
+      "ioc": "34.89.140.94:443",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/34.89.140.94"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:22:14Z",
+      "id": "2125154",
+      "ioc": "45.145.229.58:8888",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/45.145.229.58"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:22:14Z",
+      "id": "2125153",
+      "ioc": "45.150.108.177:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/45.150.108.177"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:22:01Z",
+      "id": "2125152",
+      "ioc": "46.4.159.117:443",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/46.4.159.117"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:22:01Z",
+      "id": "2125151",
+      "ioc": "46.4.159.117:80",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/46.4.159.117"
+    },
+    {
+      "confidence": 50,
+      "first_seen": "2026-12-27T00:21:38Z",
+      "id": "2125150",
+      "ioc": "49.51.47.51:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/49.51.47.51"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:21:24Z",
+      "id": "2125149",
+      "ioc": "54.169.15.95:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/54.169.15.95"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:21:22Z",
+      "id": "2125148",
+      "ioc": "57.181.33.79:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/57.181.33.79"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:21:20Z",
+      "id": "2125147",
+      "ioc": "61.37.18.125:443",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/61.37.18.125"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:21:17Z",
+      "id": "2125146",
+      "ioc": "61.37.18.213:443",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/61.37.18.213"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:21:16Z",
+      "id": "2125145",
+      "ioc": "62.60.226.58:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/62.60.226.58"
+    },
+    {
+      "confidence": 50,
+      "first_seen": "2026-12-27T00:21:12Z",
+      "id": "2125144",
+      "ioc": "64.89.162.138:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/64.89.162.138"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:21:11Z",
+      "id": "2125143",
+      "ioc": "64.90.20.201:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/64.90.20.201"
+    },
+    {
+      "confidence": 50,
+      "first_seen": "2026-12-27T00:21:10Z",
+      "id": "2125142",
+      "ioc": "65.108.227.239:443",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/65.108.227.239"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:20:54Z",
+      "id": "2125141",
+      "ioc": "8.210.178.2:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/8.210.178.2"
+    },
+    {
+      "confidence": 50,
+      "first_seen": "2026-12-27T00:20:38Z",
+      "id": "2125140",
+      "ioc": "82.41.66.92:443",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/82.41.66.92"
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:20:34Z",
+      "id": "2125139",
+      "ioc": "clear-lab-d70.cf-gi2tq3tr.workers.dev",
+      "ioc_type": "domain",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": null
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:20:20Z",
+      "id": "2125138",
+      "ioc": "93.152.215.73:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": "https://www.offensive.agency/host/93.152.215.73"
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T00:19:17Z",
+      "id": "2125137",
+      "ioc": "wuhtt5mh.bitxchange.live",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": null
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:18:09Z",
+      "id": "2125136",
+      "ioc": "http://202.163.81.87:58421/Mozi.m",
+      "ioc_type": "url",
+      "malware": "Mozi",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": "https://honeylabs.net/lookup/202.163.81.87"
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T00:17:08Z",
+      "id": "2125135",
+      "ioc": "bitxchange.live",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": null
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-27T00:04:18Z",
+      "id": "2125134",
+      "ioc": "http://123.173.4.27:36535/Mozi.m",
+      "ioc_type": "url",
+      "malware": "Mozi",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": null
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-27T00:02:31Z",
+      "id": "2125133",
+      "ioc": "7e98236d5e6e9c105d9f6e775878a2630b03226b0f1991088f975bfe308f8e59",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "source": "threatfox",
+      "threat_type": "payload",
+      "url": "https://bazaar.abuse.ch/sample/7e98236d5e6e9c105d9f6e775878a2630b03226b0f1991088f975bfe308f8e59/"
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-26T23:56:20Z",
+      "id": "2125132",
+      "ioc": "ebccnet.com",
+      "ioc_type": "domain",
+      "malware": "StrelaStealer",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": null
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-26T23:51:23Z",
+      "id": "2125131",
+      "ioc": "quick-code-ef5.cf-d51yx2ox.workers.dev",
+      "ioc_type": "domain",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": null
+    },
+    {
+      "confidence": 85,
+      "first_seen": "2026-12-26T23:31:44Z",
+      "id": "2125130",
+      "ioc": "https://govt-mpariwahan-portel.pages.dev/download",
+      "ioc_type": "url",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": "https://tajapps.com/research/"
+    },
+    {
+      "confidence": 90,
+      "first_seen": "2026-12-26T23:31:00Z",
+      "id": "2125129",
+      "ioc": "https://transaction-99897337.troncheck.sbs/",
+      "ioc_type": "url",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": "https://clickfix.carsonww.com/domains/transaction-99897337.troncheck.sbs"
+    },
+    {
+      "confidence": 85,
+      "first_seen": "2026-12-26T23:21:28Z",
+      "id": "2125128",
+      "ioc": "https://govt-mpariwahan-portel.pages.dev/",
+      "ioc_type": "url",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": "https://tajapps.com/research/"
+    },
+    {
+      "confidence": 50,
+      "first_seen": "2026-12-26T23:20:04Z",
+      "id": "2125127",
+      "ioc": "38.45.238.233:80",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": null
+    },
+    {
+      "confidence": 50,
+      "first_seen": "2026-12-26T23:20:00Z",
+      "id": "2125126",
+      "ioc": "170.106.197.19:443",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": null
+    },
+    {
+      "confidence": 50,
+      "first_seen": "2026-12-26T23:19:57Z",
+      "id": "2125125",
+      "ioc": "121.40.71.74:31337",
+      "ioc_type": "ip:port",
+      "malware": "Sliver",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": null
+    },
+    {
+      "confidence": 50,
+      "first_seen": "2026-12-26T23:19:55Z",
+      "id": "2125124",
+      "ioc": "121.127.232.149:8787",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": null
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-26T23:18:19Z",
+      "id": "2125123",
+      "ioc": "http://180.191.14.194:33263/Mozi.m",
+      "ioc_type": "url",
+      "malware": "Mozi",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": null
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-26T23:14:20Z",
+      "id": "2125122",
+      "ioc": "129.80.117.189:80",
+      "ioc_type": "ip:port",
+      "malware": "Mirai",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": null
+    },
+    {
+      "confidence": 75,
+      "first_seen": "2026-12-26T23:10:16Z",
+      "id": "2125121",
+      "ioc": "45.203.216.162:443",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "source": "threatfox",
+      "threat_type": "botnet_cc",
+      "url": null
+    },
+    {
+      "confidence": 100,
+      "first_seen": "2026-12-26T23:08:55Z",
+      "id": "2125120",
+      "ioc": "boerwj25.desasementara.com",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "source": "threatfox",
+      "threat_type": "payload_delivery",
+      "url": null
+    },
     {
       "confidence": 75,
       "first_seen": "2026-12-26T23:07:18Z",
@@ -140630,1710 +141776,38 @@
       "source": "threatfox",
       "threat_type": "botnet_cc",
       "url": "https://c2.fe80.network/finding/01a2a5ed-3520-707c-9240-e5e36687c87f"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T02:35:59Z",
-      "id": "2118053",
-      "ioc": "43.110.153.53:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a5e7-beb0-755b-82ad-7a4e43fe0bd5"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T02:29:35Z",
-      "id": "2118049",
-      "ioc": "47.253.148.108:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a5e1-e2b0-71a8-9058-977029239e50"
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T02:26:28Z",
-      "id": "2118048",
-      "ioc": "u21xupsp.aafipacitan.org",
-      "ioc_type": "domain",
-      "malware": "ClearFake",
-      "source": "threatfox",
-      "threat_type": "payload_delivery",
-      "url": null
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T02:25:26Z",
-      "id": "2118047",
-      "ioc": "aafipacitan.org",
-      "ioc_type": "domain",
-      "malware": "ClearFake",
-      "source": "threatfox",
-      "threat_type": "payload_delivery",
-      "url": null
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T02:07:40Z",
-      "id": "2118045",
-      "ioc": "8.211.195.205:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a5cd-d1f8-778c-b68e-ed38aa8aab6a"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T02:05:15Z",
-      "id": "2118044",
-      "ioc": "47.89.188.180:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a5cb-9b90-70b8-a2e6-15a042c08ecb"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T02:05:14Z",
-      "id": "2118043",
-      "ioc": "125.208.16.54:3434",
-      "ioc_type": "ip:port",
-      "malware": "ValleyRAT",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://bazaar.abuse.ch/sample/cff390f913abe520a3187b7e4f15b18a80ed72dccd1818e7564a04b5414805d1/"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T02:05:14Z",
-      "id": "2118042",
-      "ioc": "125.208.16.54:4433",
-      "ioc_type": "ip:port",
-      "malware": "ValleyRAT",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://bazaar.abuse.ch/sample/cff390f913abe520a3187b7e4f15b18a80ed72dccd1818e7564a04b5414805d1/"
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T02:03:08Z",
-      "id": "2118041",
-      "ioc": "boro178.org",
-      "ioc_type": "domain",
-      "malware": "Vidar",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T02:03:08Z",
-      "id": "2118040",
-      "ioc": "zm4.boro178.org",
-      "ioc_type": "domain",
-      "malware": "Vidar",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T02:00:03Z",
-      "id": "2118036",
-      "ioc": "125.208.16.54:3344",
-      "ioc_type": "ip:port",
-      "malware": "ValleyRAT",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T01:54:27Z",
-      "id": "2118035",
-      "ioc": "137.220.205.119:80",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T01:53:33Z",
-      "id": "2118034",
-      "ioc": "43.110.71.187:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a5c0-e560-771c-80ec-343e340dda8c"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T01:53:30Z",
-      "id": "2118033",
-      "ioc": "8.220.81.175:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a5c0-d9a8-77e2-9a7c-fc28bea6dbac"
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T01:41:15Z",
-      "id": "2118031",
-      "ioc": "8a0d86be9a1d8d12401d768e192b30ca414314d92a0a3a17abb0fe3282d2c0ca",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "source": "threatfox",
-      "threat_type": "payload",
-      "url": "https://bazaar.abuse.ch/sample/8a0d86be9a1d8d12401d768e192b30ca414314d92a0a3a17abb0fe3282d2c0ca/"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T01:35:24Z",
-      "id": "2118030",
-      "ioc": "82.147.84.74:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a5b0-4390-7e8d-9aad-c2e1a8e9201f"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T01:15:09Z",
-      "id": "2118028",
-      "ioc": "8.220.91.232:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a59d-bd60-781a-bd2d-c2b7195b234e"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T01:14:41Z",
-      "id": "2118027",
-      "ioc": "8.211.186.21:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a59d-53e8-70d0-be29-82696ae4af83"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T01:13:44Z",
-      "id": "2118022",
-      "ioc": "47.80.240.181:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a59c-7158-74eb-ad0c-4a8478b8543b"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T01:05:43Z",
-      "id": "2118020",
-      "ioc": "139.162.53.127:8888",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a595-1a70-73db-ba74-c986d49585c2"
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T01:05:34Z",
-      "id": "2118019",
-      "ioc": "fv.bor500.org",
-      "ioc_type": "domain",
-      "malware": "Vidar",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T01:04:44Z",
-      "id": "2118018",
-      "ioc": "55851cd9839f2b3ee3c591754bf4ad578c5881200d8f26e2e333fc0e3116d6ce",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "source": "threatfox",
-      "threat_type": "payload",
-      "url": "https://bazaar.abuse.ch/sample/55851cd9839f2b3ee3c591754bf4ad578c5881200d8f26e2e333fc0e3116d6ce/"
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T01:03:19Z",
-      "id": "2118017",
-      "ioc": "d5383a3de01aa5da52aa5d3eb517e3d845ed3b298c0dbff7e533f20be736b50d",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "source": "threatfox",
-      "threat_type": "payload",
-      "url": "https://bazaar.abuse.ch/sample/d5383a3de01aa5da52aa5d3eb517e3d845ed3b298c0dbff7e533f20be736b50d/"
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T01:03:18Z",
-      "id": "2118016",
-      "ioc": "75a8c8fa337b42b5b44aba9bc4ab9fe4041ab89c4ae6547ad096f850154efa98",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "source": "threatfox",
-      "threat_type": "payload",
-      "url": "https://bazaar.abuse.ch/sample/75a8c8fa337b42b5b44aba9bc4ab9fe4041ab89c4ae6547ad096f850154efa98/"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T01:02:08Z",
-      "id": "2118015",
-      "ioc": "89.110.85.213:80",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a591-d298-7367-a8d6-f092715d9706"
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T01:02:02Z",
-      "id": "2118014",
-      "ioc": "d97176d1fd9ccbcabfbe09810927a2dfa567b272ac5dd030d444cc57ee8d47e4",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "source": "threatfox",
-      "threat_type": "payload",
-      "url": "https://bazaar.abuse.ch/sample/d97176d1fd9ccbcabfbe09810927a2dfa567b272ac5dd030d444cc57ee8d47e4/"
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T01:02:01Z",
-      "id": "2118013",
-      "ioc": "b327efc4511c493c0b0d16ffaf0d9c8a6a15fa8b2282fc0291b81cc66ec7a2f4",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "source": "threatfox",
-      "threat_type": "payload",
-      "url": "https://bazaar.abuse.ch/sample/b327efc4511c493c0b0d16ffaf0d9c8a6a15fa8b2282fc0291b81cc66ec7a2f4/"
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T01:00:44Z",
-      "id": "2118012",
-      "ioc": "553f631d7b18b2b0c88d1dda876198542792395dfa68ce17bf412f5ba61d1347",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "source": "threatfox",
-      "threat_type": "payload",
-      "url": "https://bazaar.abuse.ch/sample/553f631d7b18b2b0c88d1dda876198542792395dfa68ce17bf412f5ba61d1347/"
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T01:00:43Z",
-      "id": "2118011",
-      "ioc": "69ea07cca6c15453beb9e09de39333d433a229eea804a2d53dd1316dce31af5c",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "source": "threatfox",
-      "threat_type": "payload",
-      "url": "https://bazaar.abuse.ch/sample/69ea07cca6c15453beb9e09de39333d433a229eea804a2d53dd1316dce31af5c/"
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T00:59:27Z",
-      "id": "2118010",
-      "ioc": "ed3a4119f8677c644b857287e58be88c1d04d1f63fd13c2325cbcf698f5efd7f",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "source": "threatfox",
-      "threat_type": "payload",
-      "url": "https://bazaar.abuse.ch/sample/ed3a4119f8677c644b857287e58be88c1d04d1f63fd13c2325cbcf698f5efd7f/"
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T00:59:25Z",
-      "id": "2118009",
-      "ioc": "6304f1f00c277ad306a3507e801109bf590ad10ee795c8ae6412d3a943a3d84c",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "source": "threatfox",
-      "threat_type": "payload",
-      "url": "https://bazaar.abuse.ch/sample/6304f1f00c277ad306a3507e801109bf590ad10ee795c8ae6412d3a943a3d84c/"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T00:58:18Z",
-      "id": "2118006",
-      "ioc": "43.142.242.20:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a58e-5028-717f-85ba-89a07236f6ae"
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T00:58:08Z",
-      "id": "2118005",
-      "ioc": "455fa106781866e5ce7fc77bdc7edb092e8cda80e5f55cf473dea7f1a7753e28",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "source": "threatfox",
-      "threat_type": "payload",
-      "url": "https://bazaar.abuse.ch/sample/455fa106781866e5ce7fc77bdc7edb092e8cda80e5f55cf473dea7f1a7753e28/"
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T00:58:06Z",
-      "id": "2118004",
-      "ioc": "cea60a85d787a098b12edaf8d87d659d471a18f67d631a9d144027459c09769e",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "source": "threatfox",
-      "threat_type": "payload",
-      "url": "https://bazaar.abuse.ch/sample/cea60a85d787a098b12edaf8d87d659d471a18f67d631a9d144027459c09769e/"
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T00:56:51Z",
-      "id": "2118003",
-      "ioc": "130f70a9c7788a205fa2ff561179283a9fbf5fd4a29926aa37029f5c7dc73321",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "source": "threatfox",
-      "threat_type": "payload",
-      "url": "https://bazaar.abuse.ch/sample/130f70a9c7788a205fa2ff561179283a9fbf5fd4a29926aa37029f5c7dc73321/"
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T00:56:49Z",
-      "id": "2118002",
-      "ioc": "edf4b3f6e0bb68b182941b2ddeca7b118384c58f369e6aad11c6836933243203",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "source": "threatfox",
-      "threat_type": "payload",
-      "url": "https://bazaar.abuse.ch/sample/edf4b3f6e0bb68b182941b2ddeca7b118384c58f369e6aad11c6836933243203/"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:56:19Z",
-      "id": "2118001",
-      "ioc": "192.253.229.74:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:56:14Z",
-      "id": "2118000",
-      "ioc": "168.110.210.17:3000",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:56:08Z",
-      "id": "2117999",
-      "ioc": "192.253.229.117:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:56:03Z",
-      "id": "2117998",
-      "ioc": "103.215.82.32:7007",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T00:55:33Z",
-      "id": "2117997",
-      "ioc": "53c75c298bddb220283643d2124da894a173b825e8695cab1b635ce70d491077",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "source": "threatfox",
-      "threat_type": "payload",
-      "url": "https://bazaar.abuse.ch/sample/53c75c298bddb220283643d2124da894a173b825e8695cab1b635ce70d491077/"
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T00:55:32Z",
-      "id": "2117996",
-      "ioc": "6b1cd1e077cbb56bb825ca9949cf6fc1fbdc88d32605629af59738a8949cdd81",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "source": "threatfox",
-      "threat_type": "payload",
-      "url": "https://bazaar.abuse.ch/sample/6b1cd1e077cbb56bb825ca9949cf6fc1fbdc88d32605629af59738a8949cdd81/"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T00:50:40Z",
-      "id": "2117995",
-      "ioc": "8.220.87.119:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a587-5318-731e-a0fa-73a6f03aa70f"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T00:48:03Z",
-      "id": "2117993",
-      "ioc": "47.245.140.130:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a584-edd0-75fb-b657-ebfb0e27ce66"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T00:43:35Z",
-      "id": "2117992",
-      "ioc": "8.211.201.227:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a580-dad8-7ab3-9e13-165e2a72c9a0"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T00:42:34Z",
-      "id": "2117990",
-      "ioc": "8.216.40.25:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a57f-e8a8-7b41-b2a7-c46bd1d7767c"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T00:42:00Z",
-      "id": "2117988",
-      "ioc": "122.224.55.101:31337",
-      "ioc_type": "ip:port",
-      "malware": "Sliver",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a57f-63d8-7e50-8860-049687ee1dbd"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T00:40:42Z",
-      "id": "2117985",
-      "ioc": "118.89.20.180:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a57e-3328-7459-bbce-bf275546426e"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T00:38:06Z",
-      "id": "2117984",
-      "ioc": "47.80.24.199:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a57b-d1c8-7fd3-ab2b-bb972baecf71"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T00:31:23Z",
-      "id": "2117983",
-      "ioc": "43.108.13.174:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a575-af78-7068-8d06-fa51d2eff14c"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T00:29:23Z",
-      "id": "2117982",
-      "ioc": "43.110.155.213:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a573-dab8-7876-92fb-1e3d8e8c1453"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:29:07Z",
-      "id": "2117981",
-      "ioc": "103.116.245.215:80",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/103.116.245.215"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:28:43Z",
-      "id": "2117980",
-      "ioc": "104.234.1.17:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/104.234.1.17"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:28:39Z",
-      "id": "2117979",
-      "ioc": "104.253.124.67:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/104.253.124.67"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:28:36Z",
-      "id": "2117978",
-      "ioc": "106.75.2.31:25008",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/106.75.2.31"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:28:35Z",
-      "id": "2117977",
-      "ioc": "106.75.2.31:25004",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/106.75.2.31"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:28:35Z",
-      "id": "2117976",
-      "ioc": "106.75.2.31:25000",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/106.75.2.31"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:28:32Z",
-      "id": "2117975",
-      "ioc": "107.149.94.31:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/107.149.94.31"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:28:23Z",
-      "id": "2117974",
-      "ioc": "112.121.179.91:8894",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/112.121.179.91"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:27:46Z",
-      "id": "2117973",
-      "ioc": "13.126.18.223:19000",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/13.126.18.223"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:27:46Z",
-      "id": "2117972",
-      "ioc": "13.140.173.108:8899",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/13.140.173.108"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:27:43Z",
-      "id": "2117971",
-      "ioc": "130.12.183.249:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/130.12.183.249"
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-24T00:27:36Z",
-      "id": "2117970",
-      "ioc": "134.122.155.122:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/134.122.155.122"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:27:33Z",
-      "id": "2117969",
-      "ioc": "134.122.173.235:8080",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/134.122.173.235"
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-24T00:27:10Z",
-      "id": "2117968",
-      "ioc": "144.225.33.107:8090",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/144.225.33.107"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:27:08Z",
-      "id": "2117967",
-      "ioc": "145.63.135.196:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/145.63.135.196"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:27:05Z",
-      "id": "2117966",
-      "ioc": "147.189.172.41:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/147.189.172.41"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:26:33Z",
-      "id": "2117965",
-      "ioc": "154.222.19.7:8894",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/154.222.19.7"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:26:31Z",
-      "id": "2117964",
-      "ioc": "154.40.137.139:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/154.40.137.139"
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-24T00:26:30Z",
-      "id": "2117963",
-      "ioc": "154.9.232.208:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/154.9.232.208"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:26:14Z",
-      "id": "2117962",
-      "ioc": "162.243.32.138:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/162.243.32.138"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:26:13Z",
-      "id": "2117961",
-      "ioc": "164.92.151.25:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/164.92.151.25"
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T00:26:06Z",
-      "id": "2117960",
-      "ioc": "104.233.0.22:8001",
-      "ioc_type": "ip:port",
-      "malware": "Aisuru",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://github.com/deepfield/public-research/tree/main/aisuru"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:25:59Z",
-      "id": "2117959",
-      "ioc": "172.236.213.19:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/172.236.213.19"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:25:43Z",
-      "id": "2117958",
-      "ioc": "185.132.179.93:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/185.132.179.93"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:25:37Z",
-      "id": "2117957",
-      "ioc": "185.242.3.24:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/185.242.3.24"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:25:33Z",
-      "id": "2117956",
-      "ioc": "186.241.115.112:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/186.241.115.112"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:25:32Z",
-      "id": "2117955",
-      "ioc": "186.241.74.187:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/186.241.74.187"
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-24T00:25:25Z",
-      "id": "2117954",
-      "ioc": "192.204.60.86:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/192.204.60.86"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:25:24Z",
-      "id": "2117953",
-      "ioc": "192.25.102.21:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/192.25.102.21"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:25:05Z",
-      "id": "2117952",
-      "ioc": "202.146.222.7:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/202.146.222.7"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:24:29Z",
-      "id": "2117950",
-      "ioc": "209.46.126.253:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/209.46.126.253"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:24:25Z",
-      "id": "2117949",
-      "ioc": "216.128.154.190:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/216.128.154.190"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:24:21Z",
-      "id": "2117948",
-      "ioc": "216.236.58.25:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/216.236.58.25"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:24:16Z",
-      "id": "2117946",
-      "ioc": "217.60.5.179:80",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/217.60.5.179"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:24:15Z",
-      "id": "2117945",
-      "ioc": "217.60.75.29:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/217.60.75.29"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:24:12Z",
-      "id": "2117944",
-      "ioc": "23.225.199.100:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/23.225.199.100"
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-24T00:24:03Z",
-      "id": "2117943",
-      "ioc": "27.124.36.38:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/27.124.36.38"
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-24T00:24:02Z",
-      "id": "2117942",
-      "ioc": "27.124.36.47:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/27.124.36.47"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:23:33Z",
-      "id": "2117941",
-      "ioc": "38.14.232.253:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/38.14.232.253"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:23:15Z",
-      "id": "2117940",
-      "ioc": "43.108.105.52:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/43.108.105.52"
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-24T00:22:58Z",
-      "id": "2117939",
-      "ioc": "43.225.158.95:8989",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/43.225.158.95"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:22:50Z",
-      "id": "2117938",
-      "ioc": "45.138.12.20:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/45.138.12.20"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:22:49Z",
-      "id": "2117937",
-      "ioc": "45.192.106.22:8443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/45.192.106.22"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:22:45Z",
-      "id": "2117936",
-      "ioc": "45.197.4.25:80",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/45.197.4.25"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:22:45Z",
-      "id": "2117935",
-      "ioc": "45.199.130.32:5678",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/45.199.130.32"
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-24T00:22:24Z",
-      "id": "2117934",
-      "ioc": "47.237.171.60:9009",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/47.237.171.60"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:21:57Z",
-      "id": "2117933",
-      "ioc": "47.90.141.96:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/47.90.141.96"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:21:56Z",
-      "id": "2117932",
-      "ioc": "47.90.215.123:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/47.90.215.123"
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-24T00:21:46Z",
-      "id": "2117930",
-      "ioc": "5.250.187.78:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/5.250.187.78"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:21:44Z",
-      "id": "2117929",
-      "ioc": "50.114.184.41:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/50.114.184.41"
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-24T00:21:33Z",
-      "id": "2117928",
-      "ioc": "54.167.187.28:8050",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/54.167.187.28"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:21:28Z",
-      "id": "2117927",
-      "ioc": "62.83.185.233:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/62.83.185.233"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T00:21:03Z",
-      "id": "2117926",
-      "ioc": "8.208.121.135:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a56c-35b0-71ac-8466-0c3982f9e444"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:21:03Z",
-      "id": "2117925",
-      "ioc": "8.211.116.117:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/8.211.116.117"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:20:59Z",
-      "id": "2117924",
-      "ioc": "8.213.128.146:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/8.213.128.146"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:20:51Z",
-      "id": "2117923",
-      "ioc": "8.217.10.173:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/8.217.10.173"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:20:17Z",
-      "id": "2117922",
-      "ioc": "98.158.30.103:8080",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/98.158.30.103"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:20:10Z",
-      "id": "2117921",
-      "ioc": "98.158.30.205:8080",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/98.158.30.205"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:20:10Z",
-      "id": "2117920",
-      "ioc": "98.158.30.208:8080",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/98.158.30.208"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:20:07Z",
-      "id": "2117919",
-      "ioc": "98.158.30.34:8080",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/98.158.30.34"
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-24T00:20:03Z",
-      "id": "2117918",
-      "ioc": "98.158.30.98:8080",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://www.offensive.agency/host/98.158.30.98"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T00:18:53Z",
-      "id": "2117917",
-      "ioc": "43.110.152.120:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a56a-39e0-7ce8-b7f9-01fafec5fc68"
-    },
-    {
-      "confidence": 75,
-      "first_seen": "2026-12-24T00:17:55Z",
-      "id": "2117916",
-      "ioc": "http://223.123.34.216:38198/Mozi.m",
-      "ioc_type": "url",
-      "malware": "Mozi",
-      "source": "threatfox",
-      "threat_type": "payload_delivery",
-      "url": "https://honeylabs.net/lookup/223.123.34.216"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T00:16:48Z",
-      "id": "2117915",
-      "ioc": "175.178.54.133:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a568-5198-707a-a659-8dc41e9a6e5d"
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-24T00:06:18Z",
-      "id": "2117912",
-      "ioc": "up.bor500.org",
-      "ioc_type": "domain",
-      "malware": "Vidar",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T00:05:37Z",
-      "id": "2117911",
-      "ioc": "47.252.54.163:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a55e-1480-7a59-b551-5b3869929dfb"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T00:03:22Z",
-      "id": "2117910",
-      "ioc": "47.87.81.114:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a55c-0910-7c59-85e5-32e7a4f3e0b2"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-24T00:02:57Z",
-      "id": "2117909",
-      "ioc": "8.211.223.115:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a55b-a380-7c57-8a9a-eb54b298aafa"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-23T23:55:01Z",
-      "id": "2117905",
-      "ioc": "43.114.177.66:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a554-6408-780a-b6eb-aeb9c1517290"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-23T23:54:30Z",
-      "id": "2117904",
-      "ioc": "47.85.36.44:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a553-e708-77bd-ac39-4fb294af973f"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-23T23:48:42Z",
-      "id": "2117903",
-      "ioc": "118.145.80.149:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a54e-97a8-7705-8c64-b9538de0739c"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-23T23:45:48Z",
-      "id": "2117901",
-      "ioc": "43.114.180.6:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a54b-eff8-75b8-a6d7-13d1570fab45"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-23T23:39:47Z",
-      "id": "2117898",
-      "ioc": "47.253.203.157:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a546-6dd0-7de4-8e37-3cef84909af0"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-23T23:37:09Z",
-      "id": "2117897",
-      "ioc": "43.108.45.182:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a544-0888-74e0-b1c0-5d1f99ee7fd9"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-23T23:37:06Z",
-      "id": "2117896",
-      "ioc": "43.108.101.192:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a543-f8e8-7185-980d-86e7c604e864"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-23T23:33:07Z",
-      "id": "2117895",
-      "ioc": "8.211.117.126:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a540-5350-735a-842b-b3c4c8d59461"
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-23T23:32:44Z",
-      "id": "2117894",
-      "ioc": "94.237.78.177:8443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-23T23:32:42Z",
-      "id": "2117893",
-      "ioc": "8.222.207.41:10001",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-23T23:32:41Z",
-      "id": "2117892",
-      "ioc": "67.216.201.100:2000",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-23T23:32:39Z",
-      "id": "2117891",
-      "ioc": "64.83.21.82:2000",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-23T23:32:38Z",
-      "id": "2117890",
-      "ioc": "43.157.223.23:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-23T23:32:36Z",
-      "id": "2117889",
-      "ioc": "38.76.174.244:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-23T23:32:35Z",
-      "id": "2117888",
-      "ioc": "38.55.215.108:2000",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-23T23:32:33Z",
-      "id": "2117887",
-      "ioc": "38.147.171.109:2000",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-23T23:32:31Z",
-      "id": "2117886",
-      "ioc": "202.61.75.62:8888",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-23T23:32:29Z",
-      "id": "2117885",
-      "ioc": "198.244.176.160:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-23T23:32:28Z",
-      "id": "2117884",
-      "ioc": "195.242.118.59:443",
-      "ioc_type": "ip:port",
-      "malware": "Cobalt Strike",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-23T23:32:26Z",
-      "id": "2117883",
-      "ioc": "176.65.149.193:8443",
-      "ioc_type": "ip:port",
-      "malware": "Sliver",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-23T23:32:25Z",
-      "id": "2117882",
-      "ioc": "16.178.75.42:80",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-23T23:32:23Z",
-      "id": "2117881",
-      "ioc": "16.178.75.42:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-23T23:32:22Z",
-      "id": "2117880",
-      "ioc": "144.225.93.88:8443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-23T23:32:20Z",
-      "id": "2117879",
-      "ioc": "143.14.75.132:80",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-23T23:32:19Z",
-      "id": "2117878",
-      "ioc": "143.14.75.132:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-23T23:32:17Z",
-      "id": "2117877",
-      "ioc": "118.27.146.63:8787",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-23T23:32:16Z",
-      "id": "2117876",
-      "ioc": "103.52.155.130:80",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-23T23:32:14Z",
-      "id": "2117875",
-      "ioc": "103.52.155.130:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 50,
-      "first_seen": "2026-12-23T23:32:13Z",
-      "id": "2117874",
-      "ioc": "103.117.138.23:2000",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": null
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-23T23:23:12Z",
-      "id": "2117872",
-      "ioc": "8.211.219.7:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a537-4300-7f59-87e2-0f0e068fa0d4"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-23T23:12:45Z",
-      "id": "2117867",
-      "ioc": "43.92.81.96:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a52d-ade0-7ad2-b54c-8d3f0c9235c6"
-    },
-    {
-      "confidence": 80,
-      "first_seen": "2026-12-23T23:12:44Z",
-      "id": "2117866",
-      "ioc": "47.245.31.244:443",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "source": "threatfox",
-      "threat_type": "botnet_cc",
-      "url": "https://c2.fe80.network/finding/01a2a52d-ade0-76ca-a6c6-0ba83a91f851"
-    },
-    {
-      "confidence": 100,
-      "first_seen": "2026-12-23T23:09:14Z",
-      "id": "2117865",
-      "ioc": "zhhf4t7l.aafiomibur.org",
-      "ioc_type": "domain",
-      "malware": "ClearFake",
-      "source": "threatfox",
-      "threat_type": "payload_delivery",
-      "url": null
     }
   ],
   "urlhaus": [
     {
-      "first_seen": "2026-12-26T23:06:40Z",
-      "host": "release-assets.githubusercontent.com",
-      "id": "4351770",
-      "ioc": "https://release-assets.githubusercontent.com/github-production-release-asset/1504321584/78212788-f75f-4647-94a6-273768761f2f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T22%3A55%3A50Z&rscd=attachment%3B+filename%3DUno-Arena-Client.exe&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T21%3A55%3A05Z&ske=2026-12-26T22%3A55%3A50Z&sks=b&skv=2018-11-09&sig=4wjKdA6m3sP1gwKJrO%2BumC5fBccoMV9atDOGRgWoRiM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODMyNjQ0MCwibmJmIjoxNzk4MzIyODQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mFB0VbgOTPvqqTucDG_-FScd4-vGpgsnz-A9A5mlwv8&response-content-disposition=attachment%3B%20filename%3DUno-Arena-Client.exe&response-content-type=application%2Foctet-stream",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [],
-      "url": "https://urlhaus.abuse.ch/url/4351770/"
-    },
-    {
-      "first_seen": "2026-12-26T23:02:07Z",
-      "host": "221.15.187.13",
-      "id": "4351769",
-      "ioc": "http://221.15.187.13:42607/i",
+      "first_seen": "2026-12-27T02:32:16Z",
+      "host": "42.231.88.160",
+      "id": "4352819",
+      "ioc": "http://42.231.88.160:60446/i",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
       "tags": [
-        "Mozi"
+        "elf"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351769/"
+      "url": "https://urlhaus.abuse.ch/url/4352819/"
     },
     {
-      "first_seen": "2026-12-26T22:56:05Z",
+      "first_seen": "2026-12-27T02:32:06Z",
+      "host": "123.190.28.3",
+      "id": "4352818",
+      "ioc": "http://123.190.28.3:45089/i",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [],
+      "url": "https://urlhaus.abuse.ch/url/4352818/"
+    },
+    {
+      "first_seen": "2026-12-27T02:26:07Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351768",
-      "ioc": "https://raw.githubusercontent.com/HQ447/agentic-ai-n8n/refs/heads/main/public/fonts/fa-solid-700.ttf",
+      "id": "4352817",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/mediacms/refs/heads/main/public/fonts/fa-solid-400.woff2",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -142344,13 +141818,13 @@
         "PolinRider",
         "VSCode"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351768/"
+      "url": "https://urlhaus.abuse.ch/url/4352817/"
     },
     {
-      "first_seen": "2026-12-26T22:55:10Z",
-      "host": "118.248.73.25",
-      "id": "4351767",
-      "ioc": "http://118.248.73.25:39356/i",
+      "first_seen": "2026-12-27T02:25:27Z",
+      "host": "196.190.11.194",
+      "id": "4352816",
+      "ioc": "http://196.190.11.194:43075/bin.sh",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -142360,13 +141834,13 @@
         "elf",
         "Mozi"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351767/"
+      "url": "https://urlhaus.abuse.ch/url/4352816/"
     },
     {
-      "first_seen": "2026-12-26T22:55:10Z",
+      "first_seen": "2026-12-27T02:25:09Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351766",
-      "ioc": "https://raw.githubusercontent.com/neonflux-io/solana-sniper-copy-mev-trading-bot/refs/heads/main/2_copy%20trading%20bot%28node%29%20using%20gRPC/config.js",
+      "id": "4352815",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/TodosApp/refs/heads/main/tailwind.config.js",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -142377,47 +141851,13 @@
         "PolinRider",
         "TxDataHiding"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351766/"
+      "url": "https://urlhaus.abuse.ch/url/4352815/"
     },
     {
-      "first_seen": "2026-12-26T22:55:10Z",
+      "first_seen": "2026-12-27T02:25:09Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351765",
-      "ioc": "https://raw.githubusercontent.com/Eisha313/coupon-vault/refs/heads/main/postcss.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351765/"
-    },
-    {
-      "first_seen": "2026-12-26T22:55:08Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351764",
-      "ioc": "https://raw.githubusercontent.com/HQ447/TechMart/refs/heads/main/frontend/vite.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351764/"
-    },
-    {
-      "first_seen": "2026-12-26T22:55:08Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351763",
-      "ioc": "https://raw.githubusercontent.com/ninjadevhub/jonple-Laravel-fitness/refs/heads/main/.vscode/ing",
+      "id": "4352814",
+      "ioc": "https://raw.githubusercontent.com/learnwithmotaleb/No_Internet_Alert_Flutter/refs/heads/master/.vscode/ing",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -142428,67 +141868,35 @@
         "PolinRider",
         "VSCode"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351763/"
+      "url": "https://urlhaus.abuse.ch/url/4352814/"
     },
     {
-      "first_seen": "2026-12-26T22:55:08Z",
-      "host": "222.137.180.181",
-      "id": "4351762",
-      "ioc": "http://222.137.180.181:52222/bin.sh",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "Mozi"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351762/"
-    },
-    {
-      "first_seen": "2026-12-26T22:55:07Z",
-      "host": "200.115.102.246",
-      "id": "4351761",
-      "ioc": "http://200.115.102.246:33871/i",
+      "first_seen": "2026-12-27T02:25:08Z",
+      "host": "119.185.182.211",
+      "id": "4352813",
+      "ioc": "http://119.185.182.211:37214/bin.sh",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
       "tags": [],
-      "url": "https://urlhaus.abuse.ch/url/4351761/"
+      "url": "https://urlhaus.abuse.ch/url/4352813/"
     },
     {
-      "first_seen": "2026-12-26T22:55:07Z",
-      "host": "61.53.93.239",
-      "id": "4351760",
-      "ioc": "http://61.53.93.239:51510/i",
+      "first_seen": "2026-12-27T02:25:08Z",
+      "host": "222.135.223.7",
+      "id": "4352812",
+      "ioc": "http://222.135.223.7:54671/i",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
-      "tags": [
-        "Mozi"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351760/"
+      "tags": [],
+      "url": "https://urlhaus.abuse.ch/url/4352812/"
     },
     {
-      "first_seen": "2026-12-26T22:55:07Z",
+      "first_seen": "2026-12-27T02:25:08Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351759",
-      "ioc": "https://raw.githubusercontent.com/Maksudur7/MediStore-backend/refs/heads/main/api/server.mjs",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351759/"
-    },
-    {
-      "first_seen": "2026-12-26T22:55:06Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351758",
-      "ioc": "https://raw.githubusercontent.com/developerDesinger/ai-brain/refs/heads/main/core/init",
+      "id": "4352811",
+      "ioc": "https://raw.githubusercontent.com/Mogehs/Kacha-Bazar/refs/heads/main/init",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -142499,26 +141907,500 @@
         "PolinRider",
         "TxDataHiding"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351758/"
+      "url": "https://urlhaus.abuse.ch/url/4352811/"
     },
     {
-      "first_seen": "2026-12-26T22:55:06Z",
+      "first_seen": "2026-12-27T02:25:06Z",
+      "host": "104.233.0.31",
+      "id": "4352810",
+      "ioc": "http://104.233.0.31:4545/",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "offline",
+      "tags": [
+        "geofenced",
+        "sh",
+        "ua-wget",
+        "USA"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352810/"
+    },
+    {
+      "first_seen": "2026-12-27T02:25:06Z",
+      "host": "104.233.0.31",
+      "id": "4352809",
+      "ioc": "http://104.233.0.31/wget.sh",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "offline",
+      "tags": [
+        "geofenced",
+        "sh",
+        "ua-wget",
+        "USA"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352809/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:21Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351757",
-      "ioc": "https://raw.githubusercontent.com/sqwid-app/mint-collection-script/refs/heads/master/.vscode/inl",
+      "id": "4352808",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/pro_app_backend/refs/heads/main/Routes/user.js",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352808/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:21Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352807",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/HealthApp/refs/heads/main/tailwind.config.js",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352807/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:21Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352806",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/carban-railway/refs/heads/main/tailwind.config.js",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352806/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:21Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352805",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/mern-vercel/refs/heads/main/routes/adminRouter.js",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352805/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:21Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352804",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/MERN-STACK-APP/refs/heads/main/frontend/tailwind.config.js",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352804/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:21Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352803",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/AwsPro/refs/heads/main/routes/adminRouter.js",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352803/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:21Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352802",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/PEASS-ng/refs/heads/master/public/fonts/fa-solid-400.woff2",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "VSCode"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352802/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:21Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352801",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/HealthAppBackend/refs/heads/main/Routes/routers.js",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352801/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:21Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352800",
+      "ioc": "https://raw.githubusercontent.com/TAIJULAMAN/simple-firebase/refs/heads/main/.vscode/ink",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "VSCode"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352800/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:21Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352799",
+      "ioc": "https://raw.githubusercontent.com/DenethKavinda/DenethKavinda/refs/heads/main/public/fonts/fa-solid-700.ttf",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "VSCode"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352799/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:21Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352798",
+      "ioc": "https://raw.githubusercontent.com/Mogehs/pharmacy/refs/heads/main/frontend/eslint.config.js",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352798/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:21Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352797",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/pro_app_frontend/refs/heads/main/tailwind.config.js",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352797/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:21Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352796",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/TodosApp/refs/heads/main/init",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352796/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:21Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352795",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/Iframe/refs/heads/main/tailwind.config.js",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352795/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:21Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352794",
+      "ioc": "https://raw.githubusercontent.com/Mogehs/cashbep_backend/refs/heads/main/ConnectDb/ConnectDB.js",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352794/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:20Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352793",
+      "ioc": "https://raw.githubusercontent.com/abhishekibr2/subzero-doc/refs/heads/main/.vscode/eslint",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352793/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:20Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352792",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/open-resume/refs/heads/main/public/fonts/fa-solid-400.woff2",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "VSCode"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352792/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:20Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352791",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/wear-show-frontend/refs/heads/master/init",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352791/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:20Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352790",
+      "ioc": "https://raw.githubusercontent.com/furqansidd/chalaoWebapp/refs/heads/master/.vscode/ino",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "VSCode"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352790/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:20Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352789",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/padloc/refs/heads/main/public/fonts/fa-solid-400.woff2",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "VSCode"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352789/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:20Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352788",
+      "ioc": "https://raw.githubusercontent.com/Mogehs/novieta_plus/refs/heads/main/eslint.config.js",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352788/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:20Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352787",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/streamlit-theme-generator/refs/heads/main/public/fonts/fa-solid-400.woff2",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "VSCode"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352787/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:20Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352786",
+      "ioc": "https://raw.githubusercontent.com/Mogehs/pharmacy/refs/heads/main/frontend/init",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352786/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:20Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352785",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/drivegram/refs/heads/main/public/fonts/fa-solid-400.woff2",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "VSCode"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352785/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:20Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352784",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/pro_app_frontend/refs/heads/main/init",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352784/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:20Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352783",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/Basic_socket/refs/heads/main/Sass%20frontend%20with%20mui/tailwind.config.js",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352783/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:20Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352782",
+      "ioc": "https://raw.githubusercontent.com/deepakkalaramna-thunderbrains/tru-wires-/refs/heads/main/.vscode/ink",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
       "tags": [
         "DEVPOPPER"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351757/"
+      "url": "https://urlhaus.abuse.ch/url/4352782/"
     },
     {
-      "first_seen": "2026-12-26T22:39:24Z",
+      "first_seen": "2026-12-27T02:09:20Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351756",
-      "ioc": "https://raw.githubusercontent.com/HQ447/laravel-blade-nux/refs/heads/main/vite.config.js",
+      "id": "4352781",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/AshPro/refs/heads/main/client/init",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -142529,30 +142411,13 @@
         "PolinRider",
         "TxDataHiding"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351756/"
+      "url": "https://urlhaus.abuse.ch/url/4352781/"
     },
     {
-      "first_seen": "2026-12-26T22:39:24Z",
+      "first_seen": "2026-12-27T02:09:20Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351755",
-      "ioc": "https://raw.githubusercontent.com/yeeen-hub/bel-is/refs/heads/main/tailwind.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351755/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:24Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351754",
-      "ioc": "https://raw.githubusercontent.com/ninjadevhub/warmup-Vue-Vuex-Typescript/refs/heads/main/.vscode/ing",
+      "id": "4352780",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/chatbox/refs/heads/main/public/fonts/fa-solid-400.woff2",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -142563,47 +142428,13 @@
         "PolinRider",
         "VSCode"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351754/"
+      "url": "https://urlhaus.abuse.ch/url/4352780/"
     },
     {
-      "first_seen": "2026-12-26T22:39:24Z",
+      "first_seen": "2026-12-27T02:09:20Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351753",
-      "ioc": "https://raw.githubusercontent.com/HQ447/Next.js-Portfolio/refs/heads/main/tailwind.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351753/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:24Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351752",
-      "ioc": "https://raw.githubusercontent.com/HQ447/flask-todolist/refs/heads/main/utils/clients.py",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "PolinRider",
-        "py",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351752/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:24Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351751",
-      "ioc": "https://raw.githubusercontent.com/ninjadevhub/JWW-React-Next-TailwindCSS/refs/heads/master/.vscode/ing",
+      "id": "4352779",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/Ankfh/refs/heads/main/.vscode/inl",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -142614,60 +142445,13 @@
         "PolinRider",
         "VSCode"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351751/"
+      "url": "https://urlhaus.abuse.ch/url/4352779/"
     },
     {
-      "first_seen": "2026-12-26T22:39:24Z",
+      "first_seen": "2026-12-27T02:09:20Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351750",
-      "ioc": "https://raw.githubusercontent.com/HQ447/Next.js-Dashboard/refs/heads/main/postcss.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351750/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:24Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351749",
-      "ioc": "https://raw.githubusercontent.com/FahadAliOfficial/personal-website2/refs/heads/main/eslint.config.mjs",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351749/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:23Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351748",
-      "ioc": "https://raw.githubusercontent.com/HQ447/weather-App/refs/heads/main/tailwind.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351748/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:23Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351747",
-      "ioc": "https://raw.githubusercontent.com/ninjadevhub/Vue-Vuetify-SaaS-app/refs/heads/master/.vscode/ing",
+      "id": "4352778",
+      "ioc": "https://raw.githubusercontent.com/alifhossinsajjad/smart-deals-resources/refs/heads/main/.vscode/ing",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -142678,26 +142462,13 @@
         "PolinRider",
         "VSCode"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351747/"
+      "url": "https://urlhaus.abuse.ch/url/4352778/"
     },
     {
-      "first_seen": "2026-12-26T22:39:23Z",
+      "first_seen": "2026-12-27T02:09:20Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351746",
-      "ioc": "https://raw.githubusercontent.com/FahadAliOfficial/soft-medical-store-web/refs/heads/main/postcss.config.mjs",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351746/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:23Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351745",
-      "ioc": "https://raw.githubusercontent.com/ninjadevhub/ReactHook-fitforce/refs/heads/master/src/App.js",
+      "id": "4352777",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/MERN-STACK-APP/refs/heads/main/backend/init",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -142708,128 +142479,13 @@
         "PolinRider",
         "TxDataHiding"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351745/"
+      "url": "https://urlhaus.abuse.ch/url/4352777/"
     },
     {
-      "first_seen": "2026-12-26T22:39:23Z",
+      "first_seen": "2026-12-27T02:09:20Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351744",
-      "ioc": "https://raw.githubusercontent.com/Eisha313/quick-checkout-tracker/refs/heads/main/next.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351744/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:23Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351743",
-      "ioc": "https://raw.githubusercontent.com/sksawan240-collab/SMART-TECHNICAL/refs/heads/main/init",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351743/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:23Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351742",
-      "ioc": "https://raw.githubusercontent.com/FahadAliOfficial/personal-website2/refs/heads/main/postcss.config.mjs",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351742/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:23Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351741",
-      "ioc": "https://raw.githubusercontent.com/HQ447/Department-of-Islamic-Studies-KUST/refs/heads/main/client/vite.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351741/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:23Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351740",
-      "ioc": "https://raw.githubusercontent.com/Cyber-Advance-Solutions/assignmentTask/refs/heads/master/init",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351740/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:23Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351739",
-      "ioc": "https://raw.githubusercontent.com/sksawan240-collab/smart-technical-support-university/refs/heads/main/frontend/tailwind.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351739/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:23Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351738",
-      "ioc": "https://raw.githubusercontent.com/sksawan240-collab/FOOD-EXPIRY-SYSTEM/refs/heads/main/init",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351738/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:23Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351737",
-      "ioc": "https://raw.githubusercontent.com/ninjadevhub/react-vite-tailwindcss-lovable/refs/heads/master/.vscode/ing",
+      "id": "4352776",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/fresh-lime/refs/heads/main/public/fonts/fa-solid-400.woff2",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -142840,60 +142496,13 @@
         "PolinRider",
         "VSCode"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351737/"
+      "url": "https://urlhaus.abuse.ch/url/4352776/"
     },
     {
-      "first_seen": "2026-12-26T22:39:22Z",
+      "first_seen": "2026-12-27T02:09:19Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351736",
-      "ioc": "https://raw.githubusercontent.com/HQ447/Custocare/refs/heads/main/client/vite.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351736/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:22Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351735",
-      "ioc": "https://raw.githubusercontent.com/FahadAliOfficial/Machine-Learning-Intern/refs/heads/main/.vscode/eslint",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351735/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:22Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351734",
-      "ioc": "https://raw.githubusercontent.com/HQ447/ecommerce-Redux/refs/heads/main/init",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351734/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:22Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351733",
-      "ioc": "https://raw.githubusercontent.com/ninjadevhub/gatsby-assessment/refs/heads/master/.vscode/ing",
+      "id": "4352775",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/spoticord-link-vercelupdate/refs/heads/main/public/fonts/fa-solid-400.woff2",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -142904,13 +142513,13 @@
         "PolinRider",
         "VSCode"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351733/"
+      "url": "https://urlhaus.abuse.ch/url/4352775/"
     },
     {
-      "first_seen": "2026-12-26T22:39:21Z",
+      "first_seen": "2026-12-27T02:09:19Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351732",
-      "ioc": "https://raw.githubusercontent.com/ninjadevhub/audiohook/refs/heads/master/.vscode/ing",
+      "id": "4352774",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/llm-answer-engine/refs/heads/main/public/fonts/fa-solid-400.woff2",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -142921,26 +142530,13 @@
         "PolinRider",
         "VSCode"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351732/"
+      "url": "https://urlhaus.abuse.ch/url/4352774/"
     },
     {
-      "first_seen": "2026-12-26T22:39:21Z",
+      "first_seen": "2026-12-27T02:09:19Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351731",
-      "ioc": "https://raw.githubusercontent.com/HQ447/Hamad-Ahmad/refs/heads/main/tailwind.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351731/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:20Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351730",
-      "ioc": "https://raw.githubusercontent.com/sksawan240-collab/GROCERY-PORTAL/refs/heads/main/client/tailwind.config.js",
+      "id": "4352773",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/AshPro/refs/heads/main/init",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -142951,13 +142547,13 @@
         "PolinRider",
         "TxDataHiding"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351730/"
+      "url": "https://urlhaus.abuse.ch/url/4352773/"
     },
     {
-      "first_seen": "2026-12-26T22:39:20Z",
+      "first_seen": "2026-12-27T02:09:19Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351729",
-      "ioc": "https://raw.githubusercontent.com/arroni-dm/Habit-Flow/refs/heads/main/server.ts",
+      "id": "4352772",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/carban-railway/refs/heads/main/init",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -142968,13 +142564,13 @@
         "PolinRider",
         "TxDataHiding"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351729/"
+      "url": "https://urlhaus.abuse.ch/url/4352772/"
     },
     {
-      "first_seen": "2026-12-26T22:39:20Z",
+      "first_seen": "2026-12-27T02:09:14Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351728",
-      "ioc": "https://raw.githubusercontent.com/ninjadevhub/Vue-Vuetify-SaaS-app/refs/heads/master/babel.config.js",
+      "id": "4352771",
+      "ioc": "https://raw.githubusercontent.com/Mogehs/Kacha-Bazar/refs/heads/main/next.config.mjs",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -142985,13 +142581,64 @@
         "PolinRider",
         "TxDataHiding"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351728/"
+      "url": "https://urlhaus.abuse.ch/url/4352771/"
     },
     {
-      "first_seen": "2026-12-26T22:39:20Z",
+      "first_seen": "2026-12-27T02:09:14Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351727",
-      "ioc": "https://raw.githubusercontent.com/HQ447/Kotlin-Applications/refs/heads/main/AffirmationApp-master/app/src/main/res/drawable/public/fonts/fa-solid-700.ttf",
+      "id": "4352770",
+      "ioc": "https://raw.githubusercontent.com/Mogehs/pharmacy/refs/heads/main/frontend/vite.config.js",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352770/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:14Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352769",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/AshPro/refs/heads/main/client/tailwind.config.js",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352769/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:14Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352768",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/pro_app_backend/refs/heads/main/init",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352768/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:14Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352767",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/vivek9patel.github.io/refs/heads/master/public/fonts/fa-solid-400.woff2",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -143002,13 +142649,13 @@
         "PolinRider",
         "VSCode"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351727/"
+      "url": "https://urlhaus.abuse.ch/url/4352767/"
     },
     {
-      "first_seen": "2026-12-26T22:39:20Z",
+      "first_seen": "2026-12-27T02:09:14Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351726",
-      "ioc": "https://raw.githubusercontent.com/HQ447/engines-market-fork/refs/heads/feature/live-engine-variant-design/postcss.config.mjs",
+      "id": "4352766",
+      "ioc": "https://raw.githubusercontent.com/Mogehs/cashbep_backend/refs/heads/main/init",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -143019,13 +142666,13 @@
         "PolinRider",
         "TxDataHiding"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351726/"
+      "url": "https://urlhaus.abuse.ch/url/4352766/"
     },
     {
-      "first_seen": "2026-12-26T22:39:19Z",
+      "first_seen": "2026-12-27T02:09:14Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351725",
-      "ioc": "https://raw.githubusercontent.com/ninjadevhub/hello-patient-test-chatbot/refs/heads/master/chatbot-frontend/tailwind.config.js",
+      "id": "4352765",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/mern-vercel/refs/heads/main/init",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -143036,13 +142683,13 @@
         "PolinRider",
         "TxDataHiding"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351725/"
+      "url": "https://urlhaus.abuse.ch/url/4352765/"
     },
     {
-      "first_seen": "2026-12-26T22:39:19Z",
+      "first_seen": "2026-12-27T02:09:14Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351724",
-      "ioc": "https://raw.githubusercontent.com/ninjadevhub/React-Native-Expo-test-summer/refs/heads/master/babel.config.js",
+      "id": "4352764",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/MERN-STACK-APP/refs/heads/main/frontend/init",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -143053,13 +142700,13 @@
         "PolinRider",
         "TxDataHiding"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351724/"
+      "url": "https://urlhaus.abuse.ch/url/4352764/"
     },
     {
-      "first_seen": "2026-12-26T22:39:19Z",
+      "first_seen": "2026-12-27T02:09:14Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351723",
-      "ioc": "https://raw.githubusercontent.com/HQ447/unitConverter/refs/heads/main/web/icons/public/fonts/fa-solid-700.ttf",
+      "id": "4352763",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/Gerard/refs/heads/main/public/fonts/fa-solid-400.woff2",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -143070,30 +142717,13 @@
         "PolinRider",
         "VSCode"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351723/"
+      "url": "https://urlhaus.abuse.ch/url/4352763/"
     },
     {
-      "first_seen": "2026-12-26T22:39:19Z",
+      "first_seen": "2026-12-27T02:09:14Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351722",
-      "ioc": "https://raw.githubusercontent.com/Cyber-Advance-Solutions/webRTC-Test/refs/heads/master/init",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351722/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:19Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351721",
-      "ioc": "https://raw.githubusercontent.com/HQ447/MernCraft/refs/heads/main/public/fonts/fa-solid-700.ttf",
+      "id": "4352762",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/nft-generator-py/refs/heads/main/public/fonts/fa-solid-400.woff2",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -143104,115 +142734,13 @@
         "PolinRider",
         "VSCode"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351721/"
+      "url": "https://urlhaus.abuse.ch/url/4352762/"
     },
     {
-      "first_seen": "2026-12-26T22:39:19Z",
+      "first_seen": "2026-12-27T02:09:14Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351720",
-      "ioc": "https://raw.githubusercontent.com/ninjadevhub/React-Redux/refs/heads/master/config/env.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351720/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:18Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351719",
-      "ioc": "https://raw.githubusercontent.com/HQ447/Next.js-Portfolio/refs/heads/main/init",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351719/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:18Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351718",
-      "ioc": "https://raw.githubusercontent.com/HQ447/Ai-powered-smart-healthcare-whatsapp-agent/refs/heads/main/client/vite.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351718/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:18Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351717",
-      "ioc": "https://raw.githubusercontent.com/ninjadevhub/React-Redux-saga/refs/heads/master/config/env.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351717/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:18Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351716",
-      "ioc": "https://raw.githubusercontent.com/HQ447/HiPak/refs/heads/main/client/vite.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351716/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:18Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351715",
-      "ioc": "https://raw.githubusercontent.com/neonflux-io/solana-sandwich-bot/refs/heads/main/src/dex.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351715/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:18Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351714",
-      "ioc": "https://raw.githubusercontent.com/ninjadevhub/ReactHook-fitforce/refs/heads/master/.vscode/ing",
+      "id": "4352761",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/gitprofile/refs/heads/main/public/fonts/fa-solid-400.woff2",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -143223,47 +142751,13 @@
         "PolinRider",
         "VSCode"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351714/"
+      "url": "https://urlhaus.abuse.ch/url/4352761/"
     },
     {
-      "first_seen": "2026-12-26T22:39:18Z",
+      "first_seen": "2026-12-27T02:09:14Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351713",
-      "ioc": "https://raw.githubusercontent.com/HQ447/Movie-Recommender-System-/refs/heads/main/frontend/vite.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351713/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:18Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351712",
-      "ioc": "https://raw.githubusercontent.com/sksawan240-collab/GROCERY-PORTAL/refs/heads/main/client/init",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351712/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:18Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351711",
-      "ioc": "https://raw.githubusercontent.com/ninjadevhub/TGC-frontend/refs/heads/master/.vscode/ing",
+      "id": "4352760",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/GitHubGraduation-2022/refs/heads/main/public/fonts/fa-solid-400.woff2",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -143274,13 +142768,13 @@
         "PolinRider",
         "VSCode"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351711/"
+      "url": "https://urlhaus.abuse.ch/url/4352760/"
     },
     {
-      "first_seen": "2026-12-26T22:39:18Z",
+      "first_seen": "2026-12-27T02:09:14Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351710",
-      "ioc": "https://raw.githubusercontent.com/HQ447/ecommerce-Redux/refs/heads/main/tailwind.config.js",
+      "id": "4352759",
+      "ioc": "https://raw.githubusercontent.com/muhammadhassan4129/plaza-backend/refs/heads/main/server.js",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -143291,13 +142785,13 @@
         "PolinRider",
         "TxDataHiding"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351710/"
+      "url": "https://urlhaus.abuse.ch/url/4352759/"
     },
     {
-      "first_seen": "2026-12-26T22:39:17Z",
+      "first_seen": "2026-12-27T02:09:14Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351709",
-      "ioc": "https://raw.githubusercontent.com/HQ447/Next.js-Dashboard/refs/heads/main/init",
+      "id": "4352758",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/test-mui-tailwind/refs/heads/main/tailwind.config.js",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -143308,60 +142802,13 @@
         "PolinRider",
         "TxDataHiding"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351709/"
+      "url": "https://urlhaus.abuse.ch/url/4352758/"
     },
     {
-      "first_seen": "2026-12-26T22:39:17Z",
+      "first_seen": "2026-12-27T02:09:14Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351708",
-      "ioc": "https://raw.githubusercontent.com/FahadAliOfficial/personal-website2/refs/heads/main/init",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351708/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:17Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351707",
-      "ioc": "https://raw.githubusercontent.com/sksawan240-collab/GROCERY-PORTAL/refs/heads/main/server/init",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351707/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:17Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351706",
-      "ioc": "https://raw.githubusercontent.com/HQ447/Movie-App/refs/heads/main/vite.config.ts",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351706/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:17Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351705",
-      "ioc": "https://raw.githubusercontent.com/ninjadevhub/React-AntD-GraphQL-codingChallenge/refs/heads/master/.vscode/ing",
+      "id": "4352757",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/Music-bot/refs/heads/master/public/fonts/fa-solid-400.woff2",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -143372,90 +142819,13 @@
         "PolinRider",
         "VSCode"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351705/"
+      "url": "https://urlhaus.abuse.ch/url/4352757/"
     },
     {
-      "first_seen": "2026-12-26T22:39:17Z",
+      "first_seen": "2026-12-27T02:09:14Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351704",
-      "ioc": "https://raw.githubusercontent.com/FahadAliOfficial/FalC-Compiler/refs/heads/main/.vscode/eslint",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351704/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:17Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351703",
-      "ioc": "https://raw.githubusercontent.com/HQ447/Movie-App/refs/heads/main/init",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351703/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:17Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351702",
-      "ioc": "https://raw.githubusercontent.com/HQ447/EduConnect/refs/heads/main/client/vite.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351702/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:17Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351701",
-      "ioc": "https://raw.githubusercontent.com/HQ447/smartscholaracademy/refs/heads/main/vite.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351701/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:17Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351700",
-      "ioc": "https://raw.githubusercontent.com/FahadAliOfficial/scraper-control/refs/heads/main/.vscode/eslint",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351700/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:16Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351699",
-      "ioc": "https://raw.githubusercontent.com/HQ447/Object-Oriented-Programming-in-Java/refs/heads/main/University%20Student%20Management%20System/8%20new/public/fonts/fa-solid-700.ttf",
+      "id": "4352756",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/teledrive/refs/heads/main/public/fonts/fa-solid-400.woff2",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -143466,13 +142836,47 @@
         "PolinRider",
         "VSCode"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351699/"
+      "url": "https://urlhaus.abuse.ch/url/4352756/"
     },
     {
-      "first_seen": "2026-12-26T22:39:16Z",
+      "first_seen": "2026-12-27T02:09:14Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351698",
-      "ioc": "https://raw.githubusercontent.com/ninjadevhub/houseHack-React-typescript-Styled-component/refs/heads/main/.vscode/ing",
+      "id": "4352755",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/personal-website/refs/heads/master/tailwind.config.js",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352755/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:14Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352754",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/CRUD-Backend/refs/heads/main/db.js",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352754/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:13Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352753",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/github-profile-readme-maker/refs/heads/main/public/fonts/fa-solid-400.woff2",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -143483,13 +142887,132 @@
         "PolinRider",
         "VSCode"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351698/"
+      "url": "https://urlhaus.abuse.ch/url/4352753/"
     },
     {
-      "first_seen": "2026-12-26T22:39:16Z",
+      "first_seen": "2026-12-27T02:09:13Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351697",
-      "ioc": "https://raw.githubusercontent.com/ninjadevhub/React-Native-Expo-test-summer/refs/heads/master/.vscode/ing",
+      "id": "4352752",
+      "ioc": "https://raw.githubusercontent.com/Aadil-Shabir/classdash-developer-test/refs/heads/main/tailwind.config.js",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352752/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:13Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352751",
+      "ioc": "https://raw.githubusercontent.com/Mogehs/novieta_plus/refs/heads/main/vite.config.js",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352751/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:13Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352750",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/wear-show-frontend/refs/heads/master/src/App.js",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352750/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:13Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352749",
+      "ioc": "https://raw.githubusercontent.com/Aadil-Shabir/classdash-developer-test/refs/heads/main/postcss.config.js",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352749/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:13Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352748",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/personal-website/refs/heads/master/init",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352748/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:13Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352747",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/HealthApp/refs/heads/main/init",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352747/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:13Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352746",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/Iframe/refs/heads/main/init",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "TxDataHiding"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352746/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:13Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352745",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/mattermost-developer-documentation/refs/heads/master/public/fonts/fa-solid-400.woff2",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -143500,13 +143023,13 @@
         "PolinRider",
         "VSCode"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351697/"
+      "url": "https://urlhaus.abuse.ch/url/4352745/"
     },
     {
-      "first_seen": "2026-12-26T22:39:16Z",
+      "first_seen": "2026-12-27T02:09:13Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351696",
-      "ioc": "https://raw.githubusercontent.com/HQ447/social-Links/refs/heads/main/assets/images/public/fonts/fa-solid-700.ttf",
+      "id": "4352744",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/web-terminal/refs/heads/master/public/fonts/fa-solid-400.woff2",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -143517,43 +143040,13 @@
         "PolinRider",
         "VSCode"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351696/"
+      "url": "https://urlhaus.abuse.ch/url/4352744/"
     },
     {
-      "first_seen": "2026-12-26T22:39:16Z",
+      "first_seen": "2026-12-27T02:09:12Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351695",
-      "ioc": "https://raw.githubusercontent.com/HQ447/developer-portfolios/refs/heads/master/src/utils/clients.py",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "PolinRider",
-        "py",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351695/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:16Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351694",
-      "ioc": "https://raw.githubusercontent.com/FahadAliOfficial/Desktop-Twilio-app/refs/heads/main/.vscode/eslint",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351694/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:14Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351693",
-      "ioc": "https://raw.githubusercontent.com/HQ447/Education-AI-personalized-Learning-Market-Place/refs/heads/main/frontend/postcss.config.mjs",
+      "id": "4352743",
+      "ioc": "https://raw.githubusercontent.com/Mogehs/novieta_plus/refs/heads/main/init",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -143564,111 +143057,13 @@
         "PolinRider",
         "TxDataHiding"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351693/"
+      "url": "https://urlhaus.abuse.ch/url/4352743/"
     },
     {
-      "first_seen": "2026-12-26T22:39:13Z",
+      "first_seen": "2026-12-27T02:09:12Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351692",
-      "ioc": "https://raw.githubusercontent.com/HQ447/eduAi/refs/heads/main/tailwind.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351692/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:13Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351691",
-      "ioc": "https://raw.githubusercontent.com/HQ447/CastoCare/refs/heads/main/tailwind.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351691/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:13Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351690",
-      "ioc": "https://raw.githubusercontent.com/HQ447/theNews/refs/heads/main/client/vite.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351690/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:13Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351689",
-      "ioc": "https://raw.githubusercontent.com/sksawan240-collab/smart-technical-support-university/refs/heads/main/backend/init",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351689/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:13Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351688",
-      "ioc": "https://raw.githubusercontent.com/Maksudur7/location-find/refs/heads/main/server.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351688/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:13Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351687",
-      "ioc": "https://raw.githubusercontent.com/Cyber-Advance-Solutions/rtcServer/refs/heads/master/node_scripts/index.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351687/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:12Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351686",
-      "ioc": "https://raw.githubusercontent.com/neonflux-io/MCEndgame/refs/heads/144-armor-mtx/.vscode/inl",
+      "id": "4352742",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/whosbl33h/refs/heads/main/public/fonts/fa-solid-400.woff2",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -143679,13 +143074,13 @@
         "PolinRider",
         "VSCode"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351686/"
+      "url": "https://urlhaus.abuse.ch/url/4352742/"
     },
     {
-      "first_seen": "2026-12-26T22:39:12Z",
+      "first_seen": "2026-12-27T02:09:12Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351685",
-      "ioc": "https://raw.githubusercontent.com/ninjadevhub/InstaDapp-Vue-Nuxt-TailwindCSS/refs/heads/main/.vscode/ing",
+      "id": "4352741",
+      "ioc": "https://raw.githubusercontent.com/vishal0955/my-first-pr/refs/heads/main/public/fonts/fa-solid-500.woff2",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -143696,158 +143091,13 @@
         "PolinRider",
         "VSCode"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351685/"
+      "url": "https://urlhaus.abuse.ch/url/4352741/"
     },
     {
-      "first_seen": "2026-12-26T22:39:12Z",
+      "first_seen": "2026-12-27T02:09:12Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351684",
-      "ioc": "https://raw.githubusercontent.com/sksawan240-collab/smart-technical-support-university/refs/heads/main/frontend/init",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351684/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:12Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351683",
-      "ioc": "https://raw.githubusercontent.com/Eisha313/Skynova-frontend/refs/heads/master/postcss.config.mjs",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351683/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:12Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351682",
-      "ioc": "https://raw.githubusercontent.com/ninjadevhub/warmup-Vue-Vuex-Typescript/refs/heads/main/babel.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351682/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:12Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351681",
-      "ioc": "https://raw.githubusercontent.com/neonflux-io/Crash-Game-FE/refs/heads/mufasa/tailwind.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351681/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:12Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351680",
-      "ioc": "https://raw.githubusercontent.com/HQ447/Personal-Finance-Tracker/refs/heads/main/client/vite.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351680/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:12Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351679",
-      "ioc": "https://raw.githubusercontent.com/HQ447/Zindagi-Asan-Next.js/refs/heads/main/postcss.config.mjs",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351679/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:12Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351678",
-      "ioc": "https://raw.githubusercontent.com/FahadAliOfficial/soft-medical-store-web/refs/heads/main/eslint.config.mjs",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351678/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:12Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351677",
-      "ioc": "https://raw.githubusercontent.com/yeeen-hub/portfolio-project/refs/heads/main/tailwind.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351677/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:12Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351676",
-      "ioc": "https://raw.githubusercontent.com/HQ447/DrinksShop/refs/heads/main/tailwind.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER",
-        "github",
-        "js",
-        "PolinRider",
-        "TxDataHiding"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351676/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:12Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351675",
-      "ioc": "https://raw.githubusercontent.com/Cyber-Advance-Solutions/chart-task/refs/heads/main/public/fonts/fa-solid-700.ttf",
+      "id": "4352740",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/3d-portfolio/refs/heads/master/public/fonts/fa-solid-400.woff2",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -143858,39 +143108,13 @@
         "PolinRider",
         "VSCode"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351675/"
+      "url": "https://urlhaus.abuse.ch/url/4352740/"
     },
     {
-      "first_seen": "2026-12-26T22:39:12Z",
+      "first_seen": "2026-12-27T02:09:12Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351674",
-      "ioc": "https://raw.githubusercontent.com/HQ447/salman/refs/heads/main/vite.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351674/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:12Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351673",
-      "ioc": "https://raw.githubusercontent.com/HQ447/vistaMovies/refs/heads/main/tailwind.config.js",
-      "ioc_type": "url",
-      "source": "urlhaus",
-      "status": "online",
-      "tags": [
-        "DEVPOPPER"
-      ],
-      "url": "https://urlhaus.abuse.ch/url/4351673/"
-    },
-    {
-      "first_seen": "2026-12-26T22:39:12Z",
-      "host": "raw.githubusercontent.com",
-      "id": "4351672",
-      "ioc": "https://raw.githubusercontent.com/HQ447/CastoCare/refs/heads/main/init",
+      "id": "4352739",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/test-mui-tailwind/refs/heads/main/init",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -143901,13 +143125,13 @@
         "PolinRider",
         "TxDataHiding"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351672/"
+      "url": "https://urlhaus.abuse.ch/url/4352739/"
     },
     {
-      "first_seen": "2026-12-26T22:39:12Z",
+      "first_seen": "2026-12-27T02:09:12Z",
       "host": "raw.githubusercontent.com",
-      "id": "4351671",
-      "ioc": "https://raw.githubusercontent.com/Cyber-Advance-Solutions/assignmentTask/refs/heads/master/routes/apiRoutes.js",
+      "id": "4352738",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/CRUD-Backend/refs/heads/main/.vscode/inl",
       "ioc_type": "url",
       "source": "urlhaus",
       "status": "online",
@@ -143916,9 +143140,315 @@
         "github",
         "js",
         "PolinRider",
-        "TxDataHiding"
+        "VSCode"
       ],
-      "url": "https://urlhaus.abuse.ch/url/4351671/"
+      "url": "https://urlhaus.abuse.ch/url/4352738/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:12Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352737",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/programmer290399/refs/heads/master/public/fonts/fa-solid-400.woff2",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "VSCode"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352737/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:12Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352736",
+      "ioc": "https://raw.githubusercontent.com/learnwithmotaleb/topfirebase/refs/heads/master/.vscode/ing",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "VSCode"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352736/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:11Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352735",
+      "ioc": "https://raw.githubusercontent.com/AmoghSaxena/Perplexica/refs/heads/master/public/fonts/fa-solid-400.woff2",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "VSCode"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352735/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:11Z",
+      "host": "raw.githubusercontent.com",
+      "id": "4352734",
+      "ioc": "https://raw.githubusercontent.com/Ankfh/wear-show-frontend/refs/heads/master/.vscode/inl",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "DEVPOPPER",
+        "github",
+        "js",
+        "PolinRider",
+        "VSCode"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352734/"
+    },
+    {
+      "first_seen": "2026-12-27T02:09:02Z",
+      "host": "104.233.0.31",
+      "id": "4352733",
+      "ioc": "http://104.233.0.31/bins/zerppc",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "elf",
+        "geofenced",
+        "mirai",
+        "ua-wget",
+        "USA"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352733/"
+    },
+    {
+      "first_seen": "2026-12-27T02:08:57Z",
+      "host": "104.233.0.31",
+      "id": "4352732",
+      "ioc": "http://104.233.0.31/nabmips",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "elf",
+        "geofenced",
+        "mirai",
+        "ua-wget",
+        "USA"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352732/"
+    },
+    {
+      "first_seen": "2026-12-27T02:08:55Z",
+      "host": "104.233.0.31",
+      "id": "4352731",
+      "ioc": "http://104.233.0.31/bins/zerarm7",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "elf",
+        "geofenced",
+        "mirai",
+        "ua-wget",
+        "USA"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352731/"
+    },
+    {
+      "first_seen": "2026-12-27T02:08:55Z",
+      "host": "104.233.0.31",
+      "id": "4352730",
+      "ioc": "http://104.233.0.31/bins/nabx86",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "elf",
+        "geofenced",
+        "mirai",
+        "ua-wget",
+        "USA"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352730/"
+    },
+    {
+      "first_seen": "2026-12-27T02:08:55Z",
+      "host": "104.233.0.31",
+      "id": "4352729",
+      "ioc": "http://104.233.0.31/bins/splsh4",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "elf",
+        "geofenced",
+        "mirai",
+        "ua-wget",
+        "USA"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352729/"
+    },
+    {
+      "first_seen": "2026-12-27T02:08:55Z",
+      "host": "104.233.0.31",
+      "id": "4352728",
+      "ioc": "http://104.233.0.31/v",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "elf",
+        "geofenced",
+        "mirai",
+        "ua-wget",
+        "USA"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352728/"
+    },
+    {
+      "first_seen": "2026-12-27T02:08:55Z",
+      "host": "104.233.0.31",
+      "id": "4352727",
+      "ioc": "http://104.233.0.31/bins/arm6",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "elf",
+        "geofenced",
+        "mirai",
+        "ua-wget",
+        "USA"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352727/"
+    },
+    {
+      "first_seen": "2026-12-27T02:08:55Z",
+      "host": "104.233.0.31",
+      "id": "4352726",
+      "ioc": "http://104.233.0.31/bins/arm4",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "elf",
+        "geofenced",
+        "mirai",
+        "ua-wget",
+        "USA"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352726/"
+    },
+    {
+      "first_seen": "2026-12-27T02:08:55Z",
+      "host": "104.233.0.31",
+      "id": "4352725",
+      "ioc": "http://104.233.0.31/bins/nabmips",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "elf",
+        "geofenced",
+        "mirai",
+        "ua-wget",
+        "USA"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352725/"
+    },
+    {
+      "first_seen": "2026-12-27T02:08:55Z",
+      "host": "104.233.0.31",
+      "id": "4352724",
+      "ioc": "http://104.233.0.31/bins/splarm7",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "elf",
+        "geofenced",
+        "mirai",
+        "ua-wget",
+        "USA"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352724/"
+    },
+    {
+      "first_seen": "2026-12-27T02:08:55Z",
+      "host": "104.233.0.31",
+      "id": "4352723",
+      "ioc": "http://104.233.0.31/nklppc",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "elf",
+        "geofenced",
+        "mirai",
+        "ua-wget",
+        "USA"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352723/"
+    },
+    {
+      "first_seen": "2026-12-27T02:08:55Z",
+      "host": "104.233.0.31",
+      "id": "4352722",
+      "ioc": "http://104.233.0.31/bins/x86",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "elf",
+        "geofenced",
+        "mirai",
+        "ua-wget",
+        "USA"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352722/"
+    },
+    {
+      "first_seen": "2026-12-27T02:08:55Z",
+      "host": "104.233.0.31",
+      "id": "4352721",
+      "ioc": "http://104.233.0.31/jklx86",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "elf",
+        "geofenced",
+        "mirai",
+        "ua-wget",
+        "USA"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352721/"
+    },
+    {
+      "first_seen": "2026-12-27T02:08:55Z",
+      "host": "104.233.0.31",
+      "id": "4352720",
+      "ioc": "http://104.233.0.31/bins/nabspc",
+      "ioc_type": "url",
+      "source": "urlhaus",
+      "status": "online",
+      "tags": [
+        "elf",
+        "geofenced",
+        "mirai",
+        "ua-wget",
+        "USA"
+      ],
+      "url": "https://urlhaus.abuse.ch/url/4352720/"
     }
   ]
 }
