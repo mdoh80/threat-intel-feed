@@ -6,6 +6,7 @@
 })(globalThis, function () {
   const HOUR_MS = 60 * 60 * 1000;
   const WINDOW_MS = 24 * HOUR_MS;
+  const TICK_HOURS = [24, 20, 16, 12, 8, 4, 0];
 
   function buildHourlyBuckets(items, now = Date.now()) {
     const buckets = Array.from({ length: 24 }, (_, index) => ({
@@ -25,5 +26,13 @@
     return buckets;
   }
 
-  return { buildHourlyBuckets };
+  function buildActivityAxisTicks(now = Date.now()) {
+    return TICK_HOURS.map((hoursAgo) => ({
+      label: hoursAgo ? `${hoursAgo}h` : "Now",
+      timestamp: now - hoursAgo * HOUR_MS,
+      positionPercent: ((24 - hoursAgo) / 24) * 100,
+    }));
+  }
+
+  return { buildHourlyBuckets, buildActivityAxisTicks };
 });
