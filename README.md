@@ -24,6 +24,8 @@ URLhaus and ThreatFox are abuse.ch community services. Their free APIs are subje
 2. Add the repository secrets below under **Settings → Secrets and variables → Actions**.
 3. Merge the workflows from this feature branch through the normal review process. The collector runs every 15 minutes and can also be started with **Actions → Collect threat intelligence → Run workflow**. The CISA KEV endpoint is collected on the same schedule; the source timestamp is the actual successful fetch time.
 
+Workflow actions are pinned to full commit SHAs, with the upstream major version noted in a comment. Workflow permissions are scoped to individual jobs: collection can update repository contents, deployment can publish GitHub Pages, and validation has read-only contents access. When updating an action, verify the SHA against the intended upstream release and keep the version comment in sync.
+
 | Secret | Required | Purpose |
 | --- | --- | --- |
 | `THREATFOX_AUTH_KEY` | Recommended | Auth-Key required by the ThreatFox Community API. |
@@ -57,7 +59,7 @@ python3 -m py_compile collector.py scripts/collect.py
 git diff --check
 ```
 
-The test suite covers RSS and JSON parsing, CVE extraction, deduplication, safe URL handling, secret non-persistence, and preservation of last-known-good source data after a failed fetch.
+The test suite covers RSS and JSON parsing, CVE extraction, deduplication, safe URL handling, secret non-persistence, preservation of last-known-good source data after a failed fetch, and workflow action pinning and permission scope.
 
 ## Design and data limitations
 

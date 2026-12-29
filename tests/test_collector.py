@@ -1,6 +1,8 @@
 """Unit tests for source parsing, normalization, and failure-safe persistence."""
 
 import json
+import re
+from pathlib import Path
 import unittest
 from unittest.mock import patch
 
@@ -8,6 +10,28 @@ import collector
 
 
 class CollectorTests(unittest.TestCase):
+    def test_workflows_pin_actions_and_scope_permissions_by_job(self):
+        workflows = Path(__file__).resolve().parents[1] / ".github" / "workflows"
+        uses = re.compile(r"^\s+uses:\s+([^\s]+)", re.MULTILINE)
+        for path in workflows.glob("*.yml"):
+            content = path.read_text(encoding="utf-8")
+            for reference in uses.findall(content):
+                owner_action, ref = reference.rsplit("@", 1)
+                with self.subTest(workflow=path.name, action=owner_action):
+                    self.assertRegex(ref, r"^[0-9a-f]{40}$")
+
+        collect = (workflows / "collect.yml").read_text(encoding="utf-8")
+        self.assertNotRegex(collect.split("jobs:", 1)[0], r"(?m)^permissions:")
+        self.assertIn("collect:\n    permissions:\n      contents: write", collect)
+        self.assertIn("deploy:\n    permissions:\n      contents: read\n      pages: write\n      id-token: write", collect)
+
+        pages = (workflows / "pages.yml").read_text(encoding="utf-8")
+        self.assertIn("contents: read", pages)
+        self.assertIn("pages: write", pages)
+        self.assertIn("id-token: write", pages)
+        validate = (workflows / "validate.yml").read_text(encoding="utf-8")
+        self.assertIn("permissions:\n  contents: read", validate)
+
     def test_rss_parsing_extracts_cves_and_deduplicates(self):
         payload = b"""<rss><channel><item><title>Fix CVE-2024-12345</title><description><![CDATA[<p>Summary with <strong>formatting</strong>.</p>]]></description><pubDate>Wed, 20 Nov 2024 12:00:00 GMT</pubDate><link>https://example.test/a</link></item><item><title>Fix CVE-2024-12345</title><link>https://example.test/a</link></item></channel></rss>"""
         result = collector.parse_rss(payload, "cisa_advisories")
