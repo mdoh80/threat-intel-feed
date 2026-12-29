@@ -1,10 +1,17 @@
 /* Exercise rolling activity buckets at stable UTC boundaries. */
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
 const { buildHourlyBuckets, buildActivityAxisTicks } = require("../activity-chart.js");
 
 const HOUR = 60 * 60 * 1000;
 const NOW = Date.UTC(2026, 11, 29, 12, 0, 0);
+
+test("dashboard explains the activity records and hourly grouping", () => {
+  const html = fs.readFileSync(path.join(__dirname, "..", "index.html"), "utf8");
+  assert.match(html, /CISA posts and IOC first-seen records per hour \(UTC\)\./);
+});
 
 test("returns 24 chronological buckets and retains zero-count hours", () => {
   const buckets = buildHourlyBuckets([{ published: new Date(NOW - HOUR / 2).toISOString() }], NOW);
