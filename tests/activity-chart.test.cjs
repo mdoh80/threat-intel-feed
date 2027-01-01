@@ -22,12 +22,14 @@ test("returns 24 chronological buckets and retains zero-count hours", () => {
   assert.equal(buckets[23].count, 1);
 });
 
-test("counts the exact 24-hour cutoff as outside and now as inside", () => {
+test("uses an exclusive 24-hour cutoff and includes the first instant after it", () => {
   const buckets = buildHourlyBuckets([
     { published: new Date(NOW - 24 * HOUR).toISOString() },
+    { published: new Date(NOW - 24 * HOUR + 1).toISOString() },
     { first_seen: new Date(NOW).toISOString() },
   ], NOW);
-  assert.equal(buckets.reduce((sum, bucket) => sum + bucket.count, 0), 1);
+  assert.equal(buckets.reduce((sum, bucket) => sum + bucket.count, 0), 2);
+  assert.equal(buckets[0].count, 1);
   assert.equal(buckets[23].count, 1);
 });
 
