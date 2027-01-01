@@ -13,6 +13,14 @@ test("dashboard explains the activity records and hourly grouping", () => {
   assert.match(html, /CISA posts and IOC first-seen records per hour \(UTC\)\./);
 });
 
+test("keeps activity axis endpoints while spacing labels farther apart on narrow screens", () => {
+  const css = fs.readFileSync(path.join(__dirname, "..", "styles.css"), "utf8");
+  const narrowRule = css.match(/@media \(max-width:375px\)\s*\{([\s\S]*?)\n\}/)?.[1] || "";
+  assert.match(narrowRule, /#activity-axis \.axis-tick:nth-child\(2\)/);
+  assert.match(narrowRule, /#activity-axis \.axis-tick:nth-child\(4\)/);
+  assert.match(narrowRule, /#activity-axis \.axis-tick:nth-child\(6\)\s*\{display:none\}/);
+});
+
 test("returns 24 chronological buckets and retains zero-count hours", () => {
   const buckets = buildHourlyBuckets([{ published: new Date(NOW - HOUR / 2).toISOString() }], NOW);
   assert.equal(buckets.length, 24);
