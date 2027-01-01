@@ -6,3 +6,9 @@
 .bar.zero{background:#52645a;opacity:.75}.bar:focus-visible{outline:2px solid var(--text);outline-offset:2px}
 .kev-legend{display:flex;flex-wrap:wrap;gap:8px 12px;color:var(--muted);font-size:9px;margin:-6px 0 14px}.kev-legend span{white-space:nowrap}.kev-legend .severity-critical,.cvss-badge.severity-critical{color:var(--red)}.kev-legend .severity-high,.cvss-badge.severity-high{color:var(--orange)}.kev-legend .severity-medium,.cvss-badge.severity-medium{color:var(--amber)}.kev-legend .severity-low,.cvss-badge.severity-low{color:var(--lime)}.kev-item.severity-critical{border-left-color:var(--red)}.kev-item.severity-high{border-left-color:var(--orange)}.kev-item.severity-medium{border-left-color:var(--amber)}.kev-item.severity-low{border-left-color:var(--lime)}.kev-item.severity-none,.kev-item.severity-unavailable{border-left-color:var(--border)}.kev-head{align-items:center;flex-wrap:wrap}.cvss-badge{border:1px solid currentColor;padding:3px 6px;font-size:9px;font-weight:600;white-space:nowrap}.cvss-badge.severity-none,.cvss-badge.severity-unavailable,.severity-unavailable{color:var(--muted)}
 .item-summary p{margin:0 0 8px}.item-summary p:last-child{margin-bottom:0}.item-summary h2,.item-summary h3,.item-summary h4{font:600 13px/1.3 "Space Grotesk";color:var(--text);margin:12px 0 6px}.item-summary ul,.item-summary ol{margin:8px 0;padding-left:20px}.item-summary a{color:var(--cyan);text-decoration:underline}
+/* Keep the timeline endpoints clear and give labels more room on the narrowest screens. */
+@media (max-width:375px){
+  #activity-axis .axis-tick:nth-child(2),
+  #activity-axis .axis-tick:nth-child(4),
+  #activity-axis .axis-tick:nth-child(6){display:none}
+}
