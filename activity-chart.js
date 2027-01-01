@@ -9,18 +9,20 @@
   const TICK_HOURS = [24, 20, 16, 12, 8, 4, 0];
 
   function buildHourlyBuckets(items, now = Date.now()) {
+    const windowStart = now - WINDOW_MS;
     const buckets = Array.from({ length: 24 }, (_, index) => ({
-      start: now - WINDOW_MS + index * HOUR_MS,
-      end: now - WINDOW_MS + (index + 1) * HOUR_MS,
+      start: windowStart + index * HOUR_MS,
+      end: windowStart + (index + 1) * HOUR_MS,
       count: 0,
     }));
 
     for (const item of items) {
       const rawTimestamp = item.published || item.first_seen;
       const timestamp = Date.parse(rawTimestamp);
-      if (!Number.isFinite(timestamp) || timestamp <= now - WINDOW_MS || timestamp > now) continue;
+      // The rolling window is (now - 24 hours, now]: exclude the exact cutoff and future events.
+      if (!Number.isFinite(timestamp) || timestamp <= windowStart || timestamp > now) continue;
 
-      const index = Math.min(23, Math.floor((timestamp - (now - WINDOW_MS)) / HOUR_MS));
+      const index = Math.min(23, Math.floor((timestamp - windowStart) / HOUR_MS));
       buckets[index].count += 1;
     }
     return buckets;
